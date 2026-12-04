@@ -1,0 +1,13 @@
+# системные файлы
+.DS_Store
+Thumbs.db
+
+# редакторы
+.vscode/
+.idea/
+
+# Colab / Jupyter
+.ipynb_checkpoints/
+
+# исходные CSV датасета Olist (большие, в репозиторий не идут)
+data/raw/
