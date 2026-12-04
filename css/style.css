@@ -1,0 +1,7 @@
+/* Единая точка входа стилей. Порядок: переменные → база → блоки.
+   Все пути относительные (важно для GitHub Pages).
+   Блок подключается одной строкой, например:
+   @import url("../blocks/header/header.css");
+   @import url("../blocks/header/elements/header__nav.css"); */
+@import url("variables.css");
+@import url("base.css");

@@ -1,0 +1,46 @@
+/* Базовые стили: сброс, типографика, фокус. Блоки БЭМ подключаются отдельно в style.css. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-text);
+  line-height: 1.5;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 var(--space-m);
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 var(--space-m);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+/* видимый фокус для навигации с клавиатуры */
+:focus-visible {
+  outline: 3px solid var(--color-secondary);
+  outline-offset: 2px;
+}

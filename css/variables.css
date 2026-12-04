@@ -1,0 +1,30 @@
+/* Цвета, шрифты и отступы сайта. Палитра взята из задания (набор 1).
+   Правки оттенков допускаются только по результатам проверки контраста (Этап 6). */
+:root {
+  /* палитра */
+  --color-primary: #1D3557;
+  --color-secondary: #457B9D;  /* не для мелкого текста */
+  --color-accent: #E63946;     /* не для мелкого текста; просрочки дублируются значком или подписью */
+  --color-bg: #F1FAEE;
+  --color-surface: #FFFFFF;
+  --color-text: #1D3557;
+  --color-muted: #4A5568;      /* нужно проверить контраст на фоне --color-bg */
+  --color-border: #C9D8DF;
+  --color-late: var(--color-accent);
+
+  /* шрифты: заголовки Montserrat, текст Roboto (файлы появятся в fonts/) */
+  --font-heading: "Montserrat", Arial, sans-serif;
+  --font-text: "Roboto", Arial, sans-serif;
+
+  /* отступы и размеры */
+  --space-xs: 4px;
+  --space-s: 8px;
+  --space-m: 16px;
+  --space-l: 24px;
+  --space-xl: 40px;
+  --radius: 8px;
+  --container-width: 1200px;
+
+  /* Точки перелома (в media-запросах переменные не работают, поэтому записаны здесь для справки):
+     mobile-first, базовые стили под 320 px; @media (min-width: 768px); @media (min-width: 1280px). */
+}
