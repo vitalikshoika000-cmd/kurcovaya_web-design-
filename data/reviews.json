@@ -1,0 +1,616 @@
+{
+ "meta": {
+  "window": [
+   "2017-01",
+   "2018-08"
+  ],
+  "rated_orders": 95560,
+  "comments_note": "текст комментариев не изменялся; перевод на русский выполнен автором работы",
+  "source": "Olist, CC BY-NC-SA 4.0"
+ },
+ "distribution": [
+  {
+   "score": 1,
+   "count": 9314,
+   "share": 9.75
+  },
+  {
+   "score": 2,
+   "count": 2914,
+   "share": 3.05
+  },
+  {
+   "score": 3,
+   "count": 7897,
+   "share": 8.26
+  },
+  {
+   "score": 4,
+   "count": 18843,
+   "share": 19.72
+  },
+  {
+   "score": 5,
+   "count": 56592,
+   "share": 59.22
+  }
+ ],
+ "by_lateness": [
+  {
+   "group": "вовремя",
+   "orders": 89672,
+   "avg_score": 4.29,
+   "share_low": 9.2
+  },
+  {
+   "group": "1-3 дня",
+   "orders": 1869,
+   "avg_score": 3.29,
+   "share_low": 32.1
+  },
+  {
+   "group": "4-7 дней",
+   "orders": 1802,
+   "avg_score": 2.1,
+   "share_low": 67.6
+  },
+  {
+   "group": "больше 7 дней",
+   "orders": 2860,
+   "avg_score": 1.7,
+   "share_low": 79.3
+  }
+ ],
+ "comments": [
+  {
+   "id": 1,
+   "ref": "4835d3d7",
+   "score": 1,
+   "text": "Comprei 3 frascos e chegou só 2. Me sinto lezada, não gostei . Vou passar a comprar em outro site que não repassa suas vendas .insatisfeita.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -9,
+   "state": "SP"
+  },
+  {
+   "id": 2,
+   "ref": "536c631d",
+   "score": 1,
+   "text": "O produto foi encaminhado para cidade de destino no dia 31/03 e até o momento não recebi.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": true,
+   "days_late": 2,
+   "state": "RS"
+  },
+  {
+   "id": 3,
+   "ref": "6ef03ffe",
+   "score": 1,
+   "text": "A compra foi de cinco almofadas marron. Só vieram duas, com cores diferentes. Uma marron e outra grafite.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -14,
+   "state": "MG"
+  },
+  {
+   "id": 4,
+   "ref": "8c411799",
+   "score": 1,
+   "text": "veio somente uma pastilha de 06 e nao recebi o cloro ainda !!!",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -14,
+   "state": "SP"
+  },
+  {
+   "id": 5,
+   "ref": "9b6bd257",
+   "score": 1,
+   "text": "PRECISO COM URGÊNCIA DESTE PRODUTO, ESTA DEMORANDO DEMAIS, FAVOR ME RETORNAREM COM URGÊNCIA QUANTO A ESTA ENTREGA",
+   "lang": "pt",
+   "ru": null,
+   "is_late": true,
+   "days_late": 11,
+   "state": "RS"
+  },
+  {
+   "id": 6,
+   "ref": "aace238b",
+   "score": 1,
+   "text": "Estou no aguardo da entrega dos produtos.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -5,
+   "state": "SP"
+  },
+  {
+   "id": 7,
+   "ref": "aea672ac",
+   "score": 1,
+   "text": "Comprei um produto e veio outro. Devolvi o produto. ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -5,
+   "state": "MG"
+  },
+  {
+   "id": 8,
+   "ref": "b035c46f",
+   "score": 1,
+   "text": "Meu produto veio errado outro modelo fui trocar não tem mais",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -1,
+   "state": "SP"
+  },
+  {
+   "id": 9,
+   "ref": "c8cebc0b",
+   "score": 1,
+   "text": "Descumprimento de entrega em produto alimentício ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": true,
+   "days_late": 6,
+   "state": "SP"
+  },
+  {
+   "id": 10,
+   "ref": "ed36f1c7",
+   "score": 1,
+   "text": "Produto de péssima qualidade, não recomendaria nem para meu inimigo ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -11,
+   "state": "MT"
+  },
+  {
+   "id": 11,
+   "ref": "168af4a2",
+   "score": 2,
+   "text": "O relógio que eu comprei da marca Oakley é falso, estou no aguardo de uma solução para meu problema que me agrade.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -5,
+   "state": "RJ"
+  },
+  {
+   "id": 12,
+   "ref": "23b4bc2b",
+   "score": 2,
+   "text": "Solicitei a devolução mas já se passaram as 48h e ainda não recebi retorno.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -16,
+   "state": "GO"
+  },
+  {
+   "id": 13,
+   "ref": "2a1993cf",
+   "score": 2,
+   "text": "Deveria melhorar o prazo. Demora muito tempo para entregar a mercadoria. O produto permaneceu alguns dias parado e já podia ter sido encaminhado.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -1,
+   "state": "SC"
+  },
+  {
+   "id": 14,
+   "ref": "491f2b4d",
+   "score": 2,
+   "text": "Cortina boa, escurece bem o ambiente, só esperava que o tamanho fosse conforme descrito, comprei uma cortina de 5 metros, minha sala é 4,70 e mesmo esticando toda ainda faltou.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -10,
+   "state": "MT"
+  },
+  {
+   "id": 15,
+   "ref": "579d9cc5",
+   "score": 2,
+   "text": "Não recebi ainda os produtos por incompetência dos correios, não tem como avaliar da maneira que vocês pediram. Acho que vocês deveriam mudar a pesquisa. Tipo: se não, Porque?",
+   "lang": "pt",
+   "ru": null,
+   "is_late": true,
+   "days_late": 5,
+   "state": "SP"
+  },
+  {
+   "id": 16,
+   "ref": "5e4dc005",
+   "score": 2,
+   "text": "Deveriam não ser tão demorado na entrega do produto e deveriam colocar numa caixinha mais bonitinha por ser folhado a ouro, valorizava mais o produto de vcs, mas não indicaria não.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -3,
+   "state": "PR"
+  },
+  {
+   "id": 17,
+   "ref": "6b667c97",
+   "score": 2,
+   "text": "O mosquiteiro é diferente do que eu comprei. A ilustração mostra a peça com aro de diâmetro maior e com o tecido bem franzido. O que recebi é como um funil. Detestei. ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -6,
+   "state": "MG"
+  },
+  {
+   "id": 18,
+   "ref": "ebc75dc1",
+   "score": 2,
+   "text": "tive problemas com a entrega a mercadoria não foi entrgue ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": true,
+   "days_late": 12,
+   "state": "PE"
+  },
+  {
+   "id": 19,
+   "ref": "ee9e7471",
+   "score": 2,
+   "text": "Produto vendido de baixa qualidade. Película nova já não aderiu por completo, a borda não \"cola\" bem no display. ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -12,
+   "state": "SP"
+  },
+  {
+   "id": 20,
+   "ref": "f27ec67f",
+   "score": 2,
+   "text": "O produto chegou antes do prazo, bem embalado, porém depois de montado o portão fica torto, talvez foi no transporte que danificou e entortou o produto",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -9,
+   "state": "SC"
+  },
+  {
+   "id": 21,
+   "ref": "2708a300",
+   "score": 3,
+   "text": "Produto foi entregue no prazo previsto, ainda não foi testado para ser avaliado.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -5,
+   "state": "MG"
+  },
+  {
+   "id": 22,
+   "ref": "2b2d4f42",
+   "score": 3,
+   "text": "produto recebido porem não gostei do sabor e testura do mesmo",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -12,
+   "state": "SP"
+  },
+  {
+   "id": 23,
+   "ref": "448fe45d",
+   "score": 3,
+   "text": "O produto foi entregue em um prazo menor que o programado. ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -16,
+   "state": "MG"
+  },
+  {
+   "id": 24,
+   "ref": "5218c5f0",
+   "score": 3,
+   "text": "O papel enruga um pouco ao ser aplicado. Mas é de fácil aplicação",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -6,
+   "state": "SP"
+  },
+  {
+   "id": 25,
+   "ref": "68f04219",
+   "score": 3,
+   "text": "Não me atentei as medidas dela realmente, mas achava improvável uma carteira não ter nenhum compartimento onde caiba o documento de identidade... ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -21,
+   "state": "SC"
+  },
+  {
+   "id": 26,
+   "ref": "6ca7b431",
+   "score": 3,
+   "text": "A garrafa é igual o que pensei, mais não dura muito tempo quente o café ... cerca de 1 hora só mantém ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -13,
+   "state": "SP"
+  },
+  {
+   "id": 27,
+   "ref": "84671ff3",
+   "score": 3,
+   "text": "O squeese é de qualidade inferior pois permite vazamento de liquido entre a tampa e a garrafa. Seria melhor oferecer desconto no produto ao invés de disponibilizar esse artigo.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -5,
+   "state": "SP"
+  },
+  {
+   "id": 28,
+   "ref": "9157cc9a",
+   "score": 3,
+   "text": "Produto um tanto pequeno,potes sem boa vedação na tampa.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -3,
+   "state": "RS"
+  },
+  {
+   "id": 29,
+   "ref": "d5d5c6d0",
+   "score": 3,
+   "text": "o produto veio errado mas o fornecedor resolveu o problema de maneira rápida e gentil.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -20,
+   "state": "SP"
+  },
+  {
+   "id": 30,
+   "ref": "fa478ea9",
+   "score": 3,
+   "text": "Recebi tudo normal, só que o produto não esta funcionando, ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -14,
+   "state": "SP"
+  },
+  {
+   "id": 31,
+   "ref": "1190319d",
+   "score": 4,
+   "text": "Recomendo o produto, pois é super adequado para que tem problemas alérgico. É bem macia a capa, gostei muito....",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": 0,
+   "state": "MA"
+  },
+  {
+   "id": 32,
+   "ref": "18286d37",
+   "score": 4,
+   "text": "recebi no prazo estipulado, quanto ao produto ainda não tive a oportunidade de usar, para externar minha avaliação.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -11,
+   "state": "SP"
+  },
+  {
+   "id": 33,
+   "ref": "2bb16779",
+   "score": 4,
+   "text": "Qualidade e Rapidez!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -25,
+   "state": "RJ"
+  },
+  {
+   "id": 34,
+   "ref": "46f963c2",
+   "score": 4,
+   "text": "otimo produto chegou antes do prazo, porem o frete muito caro",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -22,
+   "state": "SP"
+  },
+  {
+   "id": 35,
+   "ref": "a36fdb86",
+   "score": 4,
+   "text": "atrasou a entrega 1 dia, porem acho que os correios não ajudam, e poderiam contratar uma empresa privada.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": true,
+   "days_late": 1,
+   "state": "SP"
+  },
+  {
+   "id": 36,
+   "ref": "bd65eee0",
+   "score": 4,
+   "text": "Pano de prato muito bonito, simples mas de nuito bom gosto. Feito de pano de saco, o melhor que tem.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -13,
+   "state": "RJ"
+  },
+  {
+   "id": 37,
+   "ref": "bebc2304",
+   "score": 4,
+   "text": "Gostei do tapete. É muito bonito, porém achei o pelo baixo.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -18,
+   "state": "MG"
+  },
+  {
+   "id": 38,
+   "ref": "d6c6db8f",
+   "score": 4,
+   "text": "Produto excelente e chegou antes do prazo.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -19,
+   "state": "MG"
+  },
+  {
+   "id": 39,
+   "ref": "e315d20f",
+   "score": 4,
+   "text": "O produto chegou rápido e da forma solicitada.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -14,
+   "state": "RJ"
+  },
+  {
+   "id": 40,
+   "ref": "fb576c37",
+   "score": 4,
+   "text": "Entregue antes do previsto, produto conforme o anuncio, a unica coisa que deixou a desejar foi a forma de embalagem para envio. Pois veio dentro de um envelope, sem nenhuma proteção. ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -20,
+   "state": "RJ"
+  },
+  {
+   "id": 41,
+   "ref": "2c231e1e",
+   "score": 5,
+   "text": "Apesar da maleta ser menor do que imaginei; fiquei satisfeita! Recomendo produto! ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -23,
+   "state": "PA"
+  },
+  {
+   "id": 42,
+   "ref": "33994a80",
+   "score": 5,
+   "text": "Produto correto, foi entregue tal como descrito, antes do prazo prometido.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -14,
+   "state": "SP"
+  },
+  {
+   "id": 43,
+   "ref": "553da669",
+   "score": 5,
+   "text": "Entregue bem antes do prazo: altamente recomendável.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -16,
+   "state": "SP"
+  },
+  {
+   "id": 44,
+   "ref": "957ab7a3",
+   "score": 5,
+   "text": "Chegou antes do prazo e em perfeitas condições. Muito bem embalado.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -18,
+   "state": "RJ"
+  },
+  {
+   "id": 45,
+   "ref": "bae60928",
+   "score": 5,
+   "text": "A bolsa é ótima e o cuidado da loja é o que mais surpreendeu. Laço na sacola, cheiro de bebê, cada detalhe muito bem pensado. Parabéns! ",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -27,
+   "state": "SP"
+  },
+  {
+   "id": 46,
+   "ref": "be09358a",
+   "score": 5,
+   "text": " Chegou muito antes da data prevista 😍 Parabéns!!!!",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -13,
+   "state": "AL"
+  },
+  {
+   "id": 47,
+   "ref": "d1d1c141",
+   "score": 5,
+   "text": "vou recomendar o site , muito satisfeito",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -13,
+   "state": "SP"
+  },
+  {
+   "id": 48,
+   "ref": "d5dd563b",
+   "score": 5,
+   "text": " Produto de otima qualidade e muito bonita. Parabens. Chegou um mes antes do prazo.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -28,
+   "state": "SP"
+  },
+  {
+   "id": 49,
+   "ref": "e3a6fb08",
+   "score": 5,
+   "text": "Recebi tudo certo e antes do prazo de entrega",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -7,
+   "state": "SP"
+  },
+  {
+   "id": 50,
+   "ref": "f6d94b7e",
+   "score": 5,
+   "text": "Entrega no prazo, produto muito bom pelo preço, recomendo a loja e o produto.",
+   "lang": "pt",
+   "ru": null,
+   "is_late": false,
+   "days_late": -8,
+   "state": "SP"
+  }
+ ]
+}
