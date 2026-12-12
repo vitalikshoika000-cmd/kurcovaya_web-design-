@@ -2,11 +2,18 @@
 
 Требования:
 - формат WebP;
-- в разметке `loading="lazy"`, осмысленный `alt` и `srcset` с двумя размерами;
+- в разметке `loading="lazy"` (кроме изображений первого экрана), осмысленный `alt`, `width`, `height` и `srcset` с двумя размерами;
 - на главной странице минимум 3 изображения, на остальных минимум 1.
 
-Источники и условия использования каждого изображения записываются в таблицу ниже. Тот же список выводится на странице «О данных» и в корневом `README.md`.
+Скачано 12.12.2026; размеры 640/1280 px (карточки 400/800 px), WebP, качество 75 (без метаданных EXIF). Тот же список выводится на странице «О данных» и в корневом `README.md`.
 
-| Файл | Источник | Автор | Лицензия |
-|---|---|---|---|
-| *(заполнять по мере добавления)* | | | |
+| Файлы | Где используется | Источник | Автор | Лицензия | Черновик `alt` |
+|---|---|---|---|---|---|
+| `hero-warehouse-640.webp`, `hero-warehouse-1280.webp` | `index.html`, секция 1 (первый экран) | https://www.pexels.com/photo/workers-walking-along-aisle-in-warehouse-4487383/ | Tiger Lily | [Pexels License](https://www.pexels.com/license/) | Стеллажи склада с картонными коробками и работниками в проходе |
+| `findings-delivery-400.webp`, `findings-delivery-800.webp` | `index.html`, секция 4 («Находки») | https://www.pexels.com/photo/a-man-delivering-a-package-6682787/ | Kampus Production | [Pexels License](https://www.pexels.com/license/) | Курьер передаёт картонную посылку покупателю у двери дома |
+| `cta-packing-400.webp`, `cta-packing-800.webp` | `index.html`, секция 5 (переход к продажам) | https://www.pexels.com/photo/person-putting-tape-on-a-cardboard-6169036/ | Tima Miroshnichenko | [Pexels License](https://www.pexels.com/license/) | Заклеивание картонной посылки прозрачным упаковочным скотчем |
+| `sales-season-640.webp`, `sales-season-1280.webp` | `sales.html`, секция 1 (первый экран) | https://www.pexels.com/photo/several-gift-boxes-1666069/ | George Dolgikh | [Pexels License](https://www.pexels.com/license/) | Праздничные подарочные коробки с лентами к сезону распродаж |
+| `logistics-truck-640.webp`, `logistics-truck-1280.webp` | `logistics.html`, секция 1 (первый экран) | https://www.pexels.com/photo/man-pushing-trolley-with-big-boxes-6169660/ | Tima Miroshnichenko | [Pexels License](https://www.pexels.com/license/) | Курьер везёт тележку с большими коробками к грузовому фургону у склада |
+| `sellers-packing-640.webp`, `sellers-packing-1280.webp` | `sellers.html`, `seller.html`, секция 1 | https://www.pexels.com/photo/woman-sitting-at-the-table-and-packing-orders-7857532/ | Kampus Production | [Pexels License](https://www.pexels.com/license/) | Продавец упаковывает заказы в картонные коробки на столе рядом с ноутбуком |
+| `reviews-unboxing-640.webp`, `reviews-unboxing-1280.webp` | `reviews.html`, секция 1 (первый экран) | https://www.pexels.com/photo/man-unpacking-a-package-6958455/ | kaboompics | [Pexels License](https://www.pexels.com/license/) | Покупатель распаковывает полученную картонную посылку за столом |
+| `about-analytics-640.webp`, `about-analytics-1280.webp` | `about.html`, секция 1 (первый экран) | https://www.pexels.com/photo/women-sitting-in-a-room-with-cardboard-boxes-and-using-a-laptop-7857540/ | Kampus Production | [Pexels License](https://www.pexels.com/license/) | Учёт и проверка заказов на ноутбуке среди подготовленных коробок |
