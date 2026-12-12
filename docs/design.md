@@ -102,3 +102,27 @@
 
 Инструмент конвертации: в системе не установлены `cwebp` и `ImageMagick`. При переходе к скачиванию изображений на этапе 3 будет использован пакет `sharp` (Node.js) в локальной служебной папке `agent-context/tools/images/` (вне git).
 
+### Кандидаты фотографий (предложено, выбор за автором)
+
+Поиск выполнен 12.12.2026 на `unsplash.com` и `pexels.com` (без скачивания и регистрации). Все 16 вариантов горизонтальные, без видимых логотипов сторонних брендов, с шириной оригинала не менее 2500 px. Окончательный выбор (A или B для каждого из 8 слотов) остаётся за автором.
+
+| Слот | Вариант | Источник | Автор | Лицензия | Размер оригинала | URL страницы и краткое описание |
+|---|---|---|---|---|---|---|
+| 1 (`index` 1) | **1A** | Unsplash | CHUTTERSNAP | Unsplash License | 6048 × 4024 | https://unsplash.com/photos/brown-cardboard-boxes-on-white-metal-rack-BNBA1h-NgdY — проход склада с белыми стеллажами и коробками |
+| 1 (`index` 1) | **1B** | Pexels | Tiger Lily | Pexels License | 5200 × 3467 | https://www.pexels.com/photo/workers-walking-along-aisle-in-warehouse-4487383/ — широкий проход склада с коробками и двумя работниками |
+| 2 (`index` 4) | **2A** | Pexels | Kampus Production | Pexels License | 6016 × 4016 | https://www.pexels.com/photo/a-man-delivering-a-package-6682787/ — курьер в однотонной форме передаёт коробку у двери |
+| 2 (`index` 4) | **2B** | Pexels | Kampus Production | Pexels License | 6016 × 4016 | https://www.pexels.com/photo/a-man-receiving-a-package-6682775/ — курьер с планшетом вручает посылку покупателю на пороге |
+| 3 (`index` 5) | **3A** | Pexels | Tima Miroshnichenko | Pexels License | 6000 × 4000 | https://www.pexels.com/photo/person-putting-tape-on-a-cardboard-6169036/ — руки заклеивают картонную коробку диспенсером скотча |
+| 3 (`index` 5) | **3B** | Unsplash | Ari Sha | Unsplash License | 3706 × 2779 | https://unsplash.com/photos/cardboard-box-sealed-with-red-fragile-tape-RqZ-xGRnCYI — картонная посылка с красной лентой «FRAGILE» |
+| 4 (`sales` 1) | **4A** | Unsplash | Yevhen Buzuk | Unsplash License | 5927 × 3951 | https://unsplash.com/photos/a-pile-of-wrapped-presents-sitting-on-top-of-a-table-emm-tWY4lQ4 — праздничные коробки с гирляндой (сезонность) |
+| 4 (`sales` 1) | **4B** | Pexels | George Dolgikh | Pexels License | 4768 × 3551 | https://www.pexels.com/photo/several-gift-boxes-1666069/ — подарочные коробки с лентами на красном фоне |
+| 5 (`logistics` 1) | **5A** | Pexels | Simberto Brauserich | Pexels License | 2500 × 1658 | https://www.pexels.com/photo/white-delivery-van-parked-on-roadside-11040957/ — белый фургон доставки на городской улице без логотипов |
+| 5 (`logistics` 1) | **5B** | Pexels | Tima Miroshnichenko | Pexels License | 5867 × 3867 | https://www.pexels.com/photo/man-pushing-trolley-with-big-boxes-6169660/ — курьер с тележкой коробок у грузового фургона на погрузке |
+| 6 (`sellers` 1) | **6A** | Pexels | Kampus Production | Pexels License | 6016 × 4016 | https://www.pexels.com/photo/woman-sitting-at-the-table-and-packing-orders-7857532/ — упаковка заказов за столом с ноутбуком и накладными |
+| 6 (`sellers` 1) | **6B** | Unsplash | Rifki Kurniawan | Unsplash License | 6000 × 4000 | https://unsplash.com/photos/woman-checking-package-with-phone-near-laptop-and-boxes-k63Or81F8-M — продавец сверяет посылку по телефону рядом с ноутбуком |
+| 7 (`reviews` 1) | **7A** | Pexels | kaboompics | Pexels License | 6720 × 4480 | https://www.pexels.com/photo/man-unpacking-a-package-6958455/ — распаковка картонной посылки за столом |
+| 7 (`reviews` 1) | **7B** | Unsplash | Rifki Kurniawan | Unsplash License | 6000 × 4000 | https://unsplash.com/photos/a-woman-holding-a-box-and-a-cell-phone-VFllEJZOC8A — покупательница с двумя коробками и телефоном в руках |
+| 8 (`about` 1) | **8A** | Unsplash | TheStandingDesk | Unsplash License | 6720 × 3776 | https://unsplash.com/photos/man-in-blue-polo-shirt-using-laptop-computer-pn6tf73O2As — специалист за ноутбуком рядом с весами и коробками на складе |
+| 8 (`about` 1) | **8B** | Pexels | Kampus Production | Pexels License | 5898 × 3936 | https://www.pexels.com/photo/women-sitting-in-a-room-with-cardboard-boxes-and-using-a-laptop-7857540/ — учёт заказов на ноутбуке среди коробок |
+
+
