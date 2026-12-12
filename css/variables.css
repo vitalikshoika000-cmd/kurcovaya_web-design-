@@ -1,20 +1,37 @@
 /* Цвета, шрифты и отступы сайта. Палитра взята из задания (набор 1).
-   Правки оттенков допускаются только по результатам проверки контраста (Этап 6). */
+   Контраст измерен 12.12.2026, см. docs/design.md; палитра без изменений. */
 :root {
   /* палитра */
   --color-primary: #1D3557;
-  --color-secondary: #457B9D;  /* не для мелкого текста */
-  --color-accent: #E63946;     /* не для мелкого текста; просрочки дублируются значком или подписью */
+  --color-secondary: #457B9D;      /* 4,30:1 на фоне; не для мелкого текста */
+  --color-accent: #E63946;         /* 3,90:1 на фоне; не для мелкого текста; просрочки дублируются значком или подписью */
   --color-bg: #F1FAEE;
   --color-surface: #FFFFFF;
   --color-text: #1D3557;
-  --color-muted: #4A5568;      /* нужно проверить контраст на фоне --color-bg */
-  --color-border: #C9D8DF;
+  --color-muted: #4A5568;          /* 7,04:1 на фоне, проходит */
+  --color-border: #C9D8DF;         /* 1,37:1 на фоне; только декоративные разделители */
+  --color-control-border: #457B9D; /* рамки полей, 4,30:1 */
+  --color-focus-on-dark: #F1FAEE;  /* обводка фокуса на тёмном фоне #1D3557 (11,56:1) */
   --color-late: var(--color-accent);
 
-  /* шрифты: заголовки Montserrat, текст Roboto (файлы появятся в fonts/) */
+  /* шрифты: заголовки Montserrat, текст Roboto (подключаются ссылкой Google Fonts в <head>, см. docs/design.md) */
   --font-heading: "Montserrat", Arial, sans-serif;
   --font-text: "Roboto", Arial, sans-serif;
+
+  /* начертания */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* шкала размеров (mobile-first под 320 px; переопределения для 768 и 1280 px в base.css) */
+  --fs-small: 0.875rem;
+  --fs-body: 1rem;
+  --fs-lead: 1.125rem;
+  --fs-h3: 1.125rem;
+  --fs-h2: 1.375rem;
+  --fs-h1: 1.75rem;
+  --fs-kpi: 2rem;                  /* ≥24 px: здесь допустим красный и голубой */
 
   /* отступы и размеры */
   --space-xs: 4px;
