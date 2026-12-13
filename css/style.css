@@ -8,3 +8,13 @@
 
 /* container */
 @import url("../blocks/container/container.css");
+
+/* header */
+@import url("../blocks/header/header.css");
+@import url("../blocks/header/elements/header__skip.css");
+@import url("../blocks/header/elements/header__inner.css");
+@import url("../blocks/header/elements/header__logo.css");
+@import url("../blocks/header/elements/header__nav.css");
+@import url("../blocks/header/elements/header__list.css");
+@import url("../blocks/header/elements/header__link.css");
+@import url("../blocks/header/modifiers/header__link--active.css");
