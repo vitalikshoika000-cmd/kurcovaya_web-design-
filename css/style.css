@@ -31,3 +31,9 @@
 @import url("../blocks/card/elements/card__value.css");
 @import url("../blocks/card/elements/card__text.css");
 @import url("../blocks/card/modifiers/card--accent.css");
+/* modal */
+@import url("../blocks/modal/modal.css");
+@import url("../blocks/modal/elements/modal__dialog.css");
+@import url("../blocks/modal/elements/modal__title.css");
+@import url("../blocks/modal/elements/modal__close.css");
+@import url("../blocks/modal/modifiers/modal--open.css");
