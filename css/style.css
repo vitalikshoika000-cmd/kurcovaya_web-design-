@@ -18,3 +18,7 @@
 @import url("../blocks/header/elements/header__list.css");
 @import url("../blocks/header/elements/header__link.css");
 @import url("../blocks/header/modifiers/header__link--active.css");
+/* footer */
+@import url("../blocks/footer/footer.css");
+@import url("../blocks/footer/elements/footer__text.css");
+@import url("../blocks/footer/elements/footer__link.css");
