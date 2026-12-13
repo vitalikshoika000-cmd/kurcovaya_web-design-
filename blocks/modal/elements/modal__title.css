@@ -1,0 +1,8 @@
+.modal__title {
+  margin: 0 0 var(--space-m);
+  padding-right: var(--space-xl);
+  font-family: var(--font-heading);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}

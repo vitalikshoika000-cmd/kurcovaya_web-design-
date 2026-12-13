@@ -1,0 +1,23 @@
+.header__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-xs);
+}
+
+@media (min-width: 768px) {
+  .header__list {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: var(--space-s);
+  }
+}
+
+@media (min-width: 1280px) {
+  .header__list {
+    gap: var(--space-m);
+  }
+}

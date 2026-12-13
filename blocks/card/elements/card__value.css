@@ -1,0 +1,8 @@
+.card__value {
+  margin: 0 0 var(--space-s);
+  font-family: var(--font-heading);
+  font-size: var(--fs-kpi);
+  font-weight: var(--fw-bold);
+  line-height: 1.1;
+  color: var(--color-primary);
+}

@@ -1,0 +1,4 @@
+.header__link--active {
+  font-weight: var(--fw-bold);
+  border-bottom-color: var(--color-accent);
+}
