@@ -22,3 +22,6 @@
 @import url("../blocks/footer/footer.css");
 @import url("../blocks/footer/elements/footer__text.css");
 @import url("../blocks/footer/elements/footer__link.css");
+/* button */
+@import url("../blocks/button/button.css");
+@import url("../blocks/button/modifiers/button--secondary.css");
