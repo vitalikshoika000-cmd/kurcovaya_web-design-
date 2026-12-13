@@ -5,3 +5,6 @@
    @import url("../blocks/header/elements/header__nav.css"); */
 @import url("variables.css");
 @import url("base.css");
+
+/* container */
+@import url("../blocks/container/container.css");
