@@ -77,6 +77,7 @@
 @import url("../blocks/toolbar/elements/toolbar__field.css");
 @import url("../blocks/toolbar/elements/toolbar__label.css");
 @import url("../blocks/toolbar/elements/toolbar__control.css");
+@import url("../blocks/toolbar/elements/toolbar__check.css");
 @import url("../blocks/toolbar/elements/toolbar__meta.css");
 /* chart-box */
 @import url("../blocks/chart-box/chart-box.css");

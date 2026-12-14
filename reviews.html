@@ -59,13 +59,13 @@
         <div class="section__header">
           <h2 class="section__title" id="distribution-title">Распределение оценок от 1 до 5 баллов</h2>
           <p class="section__lead">
-            Итоги по последнему отзыву каждого из 95 560 оценённых заказов в файле <code>data/reviews.json</code> (ещё 643 заказа без оценки).
+            Итоги по последнему отзыву каждого из 95 560 оценённых заказов за 2017–2018 годы (ещё 643 заказа без оценки).
           </p>
         </div>
 
         <div class="chart-box">
           <p class="chart-box__status" id="distribution-status" aria-live="polite">
-            График подготовлен под загрузку данных из <code>data/reviews.json</code>.
+            Загрузка распределения оценок...
           </p>
           <div class="chart-box__scroll">
             <div class="chart-box__canvas-wrap">
@@ -104,7 +104,7 @@
 
         <div class="chart-box">
           <p class="chart-box__status" id="lateness-score-status" aria-live="polite">
-            Диаграмма подготовлена под загрузку групп просрочки из <code>data/reviews.json</code>.
+            Загрузка групп срока доставки...
           </p>
           <div class="chart-box__scroll">
             <div class="chart-box__canvas-wrap">
@@ -150,8 +150,14 @@
               <option value="ontime">Доставлены вовремя</option>
             </select>
           </div>
+          <div class="toolbar__field">
+            <label class="toolbar__check" for="comment-ru-only">
+              <input type="checkbox" id="comment-ru-only" name="comment-ru-only" checked>
+              <span>Только с переводом на русский (15)</span>
+            </label>
+          </div>
           <p class="toolbar__meta" id="comments-status" aria-live="polite">
-            Показаны 3 примера из 50 (полная выборка загружается из <code>data/reviews.json</code>).
+            Загрузка выборки комментариев...
           </p>
         </div>
 
@@ -206,7 +212,7 @@
       <h2 class="modal__title" id="modal-review-title">Полный текст отзыва <span data-modal-review="ref">#536c631d</span></h2>
       <button class="modal__close" type="button" aria-label="Закрыть окно">&times;</button>
       <p><strong>Оценка и доставка:</strong> <span data-modal-review="meta">1 из 5, штат RS, опоздание 2 дня</span>.</p>
-      <p><strong>Оригинал (португальский, <code>lang="pt"</code>):</strong></p>
+      <p><strong>Оригинал (португальский язык):</strong></p>
       <blockquote class="card__quote" lang="pt" data-modal-review="text">O produto foi encaminhado para cidade de destino no dia 31/03 e até o momento não recebi.</blockquote>
       <p><strong>Перевод на русский:</strong> <span data-modal-review="translation">Товар был направлен в город назначения 31.03, но до сих пор я его не получил.</span></p>
     </div>
