@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-labelledby="schema-title schema-desc">
+  <title id="schema-title">Схема девяти таблиц набора Olist и ключей объединения</title>
+  <desc id="schema-desc">Центральная таблица orders связана по order_id с order_items, order_payments и order_reviews, по customer_id с customers; order_items связана с products и sellers; таблица geolocation не используется.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#457B9D"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="798" height="458" rx="12" fill="#F1FAEE" stroke="#C9D8DF" stroke-width="2"/>
+
+  <text x="28" y="36" font-family="Montserrat, Arial, sans-serif" font-size="19" font-weight="700" fill="#1D3557">Схема таблиц Olist и ключей объединения</text>
+  <text x="28" y="56" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#4A5568">Позиции, платежи и отзывы предварительно агрегируются до уровня заказа (96 203 строки в окне)</text>
+
+  <!-- Центр: orders -->
+  <g>
+    <rect x="275" y="76" width="250" height="84" rx="8" fill="#1D3557"/>
+    <text x="400" y="102" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">orders</text>
+    <text x="400" y="124" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#F1FAEE">99 441 строка → 96 203 в окне</text>
+    <text x="400" y="144" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#C9D8DF">ключи: order_id, customer_id</text>
+  </g>
+
+  <!-- Слева: customers -->
+  <g>
+    <rect x="28" y="84" width="185" height="68" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <text x="40" y="108" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D3557">customers</text>
+    <text x="40" y="128" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">99 441 · штат клиента</text>
+  </g>
+  <line x1="275" y1="118" x2="215" y2="118" stroke="#457B9D" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="245" y="110" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#1D3557">customer_id</text>
+
+  <!-- Справа: order_reviews -->
+  <g>
+    <rect x="587" y="84" width="185" height="68" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <text x="599" y="108" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D3557">order_reviews</text>
+    <text x="599" y="128" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">99 224 · последний отзыв</text>
+  </g>
+  <line x1="525" y1="118" x2="585" y2="118" stroke="#457B9D" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="555" y="110" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#1D3557">order_id</text>
+
+  <!-- Ниже слева: order_payments -->
+  <g>
+    <rect x="28" y="210" width="185" height="72" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <text x="40" y="236" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D3557">order_payments</text>
+    <text x="40" y="256" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">103 886 · сверка сумм</text>
+  </g>
+  <path d="M 330 160 L 330 186 L 120 186 L 120 208" fill="none" stroke="#457B9D" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="225" y="180" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#1D3557">order_id (агрегация)</text>
+
+  <!-- Ниже центр: order_items -->
+  <g>
+    <rect x="275" y="210" width="250" height="78" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <rect x="275" y="210" width="5" height="78" rx="2" fill="#E63946"/>
+    <text x="292" y="236" font-family="Montserrat, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D3557">order_items</text>
+    <text x="292" y="256" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#1D3557">112 650 позиций · price без доставки</text>
+    <text x="292" y="274" font-family="Roboto, Arial, sans-serif" font-size="11" fill="#4A5568">свёртка до заказа (96 203 вместо 109 872)</text>
+  </g>
+  <line x1="400" y1="160" x2="400" y2="208" stroke="#457B9D" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="434" y="188" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#1D3557">order_id</text>
+
+  <!-- Внизу слева: sellers -->
+  <g>
+    <rect x="28" y="346" width="210" height="78" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <text x="40" y="372" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D3557">sellers</text>
+    <text x="40" y="392" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">3 095 · в окне 2 945</text>
+    <text x="40" y="410" font-family="Roboto, Arial, sans-serif" font-size="11" fill="#4A5568">в каталоге 625 (от 30+ заказов)</text>
+  </g>
+  <path d="M 340 288 L 340 316 L 133 316 L 133 344" fill="none" stroke="#457B9D" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="240" y="310" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#1D3557">seller_id</text>
+
+  <!-- Внизу центр: products -->
+  <g>
+    <rect x="275" y="346" width="225" height="78" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <text x="288" y="372" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D3557">products</text>
+    <text x="288" y="392" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">32 951 товар · 74 категории</text>
+    <text x="288" y="410" font-family="Roboto, Arial, sans-serif" font-size="11" fill="#4A5568">ключ: product_category_name</text>
+  </g>
+  <line x1="400" y1="288" x2="400" y2="344" stroke="#457B9D" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="434" y="320" font-family="Roboto, Arial, sans-serif" font-size="11" font-weight="500" fill="#1D3557">product_id</text>
+
+  <!-- Внизу справа: category_translation -->
+  <g>
+    <rect x="546" y="346" width="226" height="78" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <text x="558" y="372" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D3557">category_translation</text>
+    <text x="558" y="392" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">71 перевод EN + 17 RU вручную</text>
+    <text x="558" y="410" font-family="Roboto, Arial, sans-serif" font-size="11" fill="#4A5568">77,6 % выручки с переводом RU</text>
+  </g>
+  <line x1="500" y1="385" x2="544" y2="385" stroke="#457B9D" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Справа отдельно: geolocation -->
+  <g>
+    <rect x="587" y="210" width="185" height="72" rx="8" fill="#FFFFFF" stroke="#457B9D" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="599" y="236" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="700" fill="#4A5568">geolocation</text>
+    <text x="599" y="256" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">не используется в витрине</text>
+    <text x="599" y="272" font-family="Roboto, Arial, sans-serif" font-size="11" fill="#4A5568">штаты из customers и sellers</text>
+  </g>
+</svg>

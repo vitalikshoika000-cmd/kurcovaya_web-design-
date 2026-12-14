@@ -1,0 +1,16 @@
+.cta__box {
+  display: grid;
+  gap: var(--space-l);
+  align-items: center;
+  padding: var(--space-l);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+@media (min-width: 768px) {
+  .cta__box {
+    grid-template-columns: 1.2fr 0.8fr;
+    padding: var(--space-xl);
+  }
+}

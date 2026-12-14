@@ -1,0 +1,4 @@
+.section__header {
+  margin-bottom: var(--space-l);
+  max-width: 760px;
+}

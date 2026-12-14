@@ -1,0 +1,5 @@
+@media (min-width: 768px) {
+  .cta__box--single {
+    grid-template-columns: 1fr;
+  }
+}

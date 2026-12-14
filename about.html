@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О данных, методологии и лицензиях: Olist Мониторинг</title>
+  <meta name="description" content="Паспорт набора данных Olist (Schema.org Dataset), схема таблиц, шаги очистки в Google Colab, ограничения, глоссарий и источники изображений.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Brazilian E-Commerce Public Dataset by Olist (агрегированная витрина 2017–2018)",
+    "description": "Подготовленные JSON-агрегаты по 96 203 доставленным заказам бразильского маркетплейса Olist за январь 2017 – август 2018 года для учебного веб-сервиса мониторинга продаж.",
+    "url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "temporalCoverage": "2017-01/2018-08",
+    "creator": {
+      "@type": "Organization",
+      "name": "Olist"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <a class="header__skip" href="#main">Перейти к содержанию</a>
+    <div class="header__inner container">
+      <a class="header__logo" href="index.html">Olist Мониторинг</a>
+      <nav class="header__nav" aria-label="Основное меню">
+        <ul class="header__list">
+          <li><a class="header__link" href="index.html">Главная</a></li>
+          <li><a class="header__link" href="sales.html">Продажи</a></li>
+          <li><a class="header__link" href="logistics.html">Доставка</a></li>
+          <li><a class="header__link" href="sellers.html">Продавцы</a></li>
+          <li><a class="header__link" href="reviews.html">Отзывы</a></li>
+          <li><a class="header__link header__link--active" href="about.html" aria-current="page">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="about-hero-title">
+      <div class="hero__inner container">
+        <div>
+          <h1 class="hero__title" id="about-hero-title">О наборе данных, очистке и ограничениях</h1>
+          <p class="hero__lead">
+            Сервис работает полностью на стороне браузера без сервера и использует пять заранее очищенных JSON-файлов, собранных из публичного набора данных бразильского маркетплейса Olist.
+          </p>
+          <div class="hero__actions">
+            <a class="button" href="#methodology-prep">Как готовили данные</a>
+            <a class="button button--secondary" href="#glossary-section">Глоссарий терминов</a>
+          </div>
+        </div>
+        <img
+          class="hero__image"
+          src="images/about-analytics-640.webp"
+          srcset="images/about-analytics-640.webp 640w, images/about-analytics-1280.webp 1280w"
+          sizes="(min-width: 768px) 42vw, 100vw"
+          alt="Учёт и проверка заказов на ноутбуке среди подготовленных коробок"
+          width="1280"
+          height="854"
+        >
+      </div>
+    </section>
+
+    <section class="section" id="dataset-passport" aria-labelledby="passport-title" itemscope itemtype="https://schema.org/Dataset">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="passport-title">Источник и паспорт набора данных</h2>
+          <p class="section__lead">
+            Первоисточник: <a itemprop="url" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce"><span itemprop="name">Brazilian E-Commerce Public Dataset by Olist</span></a> (Kaggle),
+            условия распространения: <a itemprop="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>,
+            охват витрины: <meta itemprop="temporalCoverage" content="2017-01/2018-08">январь 2017 – август 2018.
+            <span itemprop="description">Блокнот обработки: <a href="notebooks/olist_data_preparation.ipynb">notebooks/olist_data_preparation.ipynb</a>.</span>
+          </p>
+        </div>
+
+        <div class="grid grid--kpi">
+          <article class="card">
+            <h3 class="card__title">Исходные заказы</h3>
+            <p class="card__value">99 441</p>
+            <p class="card__text">Объединены восемь рабочих CSV-таблиц из девяти таблиц набора.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Учтённые заказы</h3>
+            <p class="card__value">96 203</p>
+            <p class="card__text">Доставленные заказы с заполненными датами внутри окна.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Окно наблюдения</h3>
+            <p class="card__value">20 мес.</p>
+            <p class="card__text">От января 2017 до августа 2018 года (минимум 750 заказов).</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Объём витрины</h3>
+            <p class="card__value">164 КБ</p>
+            <p class="card__text">Пять файлов JSON в папке <code>data/</code> весом от 3,3 до 127,4 КБ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="methodology-prep" aria-labelledby="prep-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="prep-title">Схема таблиц, ключи объединения и очистка</h2>
+        </div>
+        <div class="grid grid--split-lg">
+          <div id="about-prep-text">
+            <p>
+              Подготовка данных выполнена воспроизводимым скриптом на языке Python с библиотекой pandas в облачной среде Google Colab. Из девяти таблиц исходного набора Kaggle задействованы восемь: таблица почтовых координат геолокации исключена, поскольку штаты покупателей и продавцов уже заданы в таблицах клиентов и магазинов.
+            </p>
+            <p>
+              В основе модели лежит таблица заказов (99 441 строка). Прямое соединение с таблицей товарных позиций (112 650 строк) размножило бы заказы и дало 109 872 строки вместо 96 203, завысив суммы и счётчики. Поэтому до объединения таблицы позиций, платежей и отзывов агрегируются до уровня одного заказа: по позициям суммируются цены товаров без стоимости доставки, а из нескольких отзывов к одному заказу остаётся последний по дате создания.
+            </p>
+            <p>
+              Учитываются только доставленные заказы с заполненными датами покупки, вручения и ожидаемой даты доставки. Ожидаемая дата в наборе записана на полночь, поэтому опоздание определяется по календарным дням: заказ считается просроченным, если доставлен минимум на один день позже плановой даты. Итоговые агрегаты сохранены в пяти компактных JSON-файлах общим объёмом около 164 КБ.
+            </p>
+          </div>
+          <img
+            class="section__media"
+            src="images/olist-schema.svg"
+            alt="Схема девяти таблиц набора Olist и ключей их объединения"
+            width="800"
+            height="460"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="methodology-limits" aria-labelledby="limits-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="limits-title">Ограничения набора данных</h2>
+        </div>
+        <div class="callout" id="about-limits-text">
+          <p class="callout__text">
+            Первое ограничение связано с границами периода. В 2016 году и в сентябре–октябре 2018 года в наборе от одного до 324 заказов в месяц (всего 349 заказов), чего недостаточно для надёжных долей. Правило порога в 500 доставленных заказов задаёт окно из двадцати полных месяцев с января 2017 по август 2018 года (от 750 заказов в месяц, всего 96 203 учтённых заказа).
+          </p>
+          <p class="callout__text">
+            Второе ограничение касается воронки и состава выборки. Набор Olist не содержит данных о посещениях витрины и просмотрах страниц, поэтому конверсию посетителей в покупателей рассчитать нельзя. Кроме того, у 643 учтённых заказов оценка отсутствует, заказы с товарами нескольких магазинов учитываются у каждого продавца, а в каталоге скрыты 2 320 магазинов с числом заказов меньше 30. Три штата с малым числом доставок (AC, AP, RR: до 80 заказов) помечаются отдельно. Наконец, данные собраны в 2017–2018 годах, поэтому их нельзя переносить на текущий рынок без поправки на время.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="glossary-section" aria-labelledby="glossary-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="glossary-title">Глоссарий основных терминов</h2>
+          <p class="section__lead">
+            Определения показателей и понятий, применяемых на страницах веб-сервиса.
+          </p>
+        </div>
+
+        <dl class="glossary" id="glossary-list">
+          <div class="glossary__item">
+            <dt class="glossary__term">Заказ</dt>
+            <dd class="glossary__def">Единица учёта сделки в наборе Olist с уникальным идентификатором, датой покупки, плановой и фактической датами доставки. В витрину включаются 96 203 доставленных заказа с заполненными датами за период с января 2017 по август 2018 года.</dd>
+          </div>
+          <div class="glossary__item">
+            <dt class="glossary__term">Средний чек</dt>
+            <dd class="glossary__def">Средняя стоимость товаров в одном доставленном заказе. Рассчитывается делением общей выручки на число учтённых заказов за выбранный период. По всему окну витрины средний чек составляет 137,00 бразильского реала без учёта стоимости доставки.</dd>
+          </div>
+          <div class="glossary__item">
+            <dt class="glossary__term">Выручка</dt>
+            <dd class="glossary__def">Суммарная стоимость всех товарных позиций, входящих в учитываемые доставленные заказы за наблюдаемый период. Выручка выражена в бразильских реалах (R$) по цене товара без прибавления платы за перевозку. За двадцать месяцев она составила 13 179 777,95 R$.</dd>
+          </div>
+          <div class="glossary__item">
+            <dt class="glossary__term">Просрочка</dt>
+            <dd class="glossary__def">Доставка заказа покупателю позже календарного дня, указанного в поле ожидаемой даты. Так как плановая дата в исходной таблице всегда записана на полночь, заказ, вручённый в течение обещанного дня, считается доставленным вовремя без опоздания.</dd>
+          </div>
+          <div class="glossary__item">
+            <dt class="glossary__term">Категория</dt>
+            <dd class="glossary__def">Товарная группа, к которой отнесены проданные позиции в таблице товаров Olist. В окне выделены 74 категории на португальском языке; для 71 группы есть английский перевод из набора, а для 17 крупнейших добавлены русские названия.</dd>
+          </div>
+          <div class="glossary__item">
+            <dt class="glossary__term">Оценка</dt>
+            <dd class="glossary__def">Балл удовлетворённости покупателя от 1 до 5, выставленный в отзыве после заказа. Если к одному заказу оставлено несколько отзывов, в расчёт берётся последний по времени создания. Средняя оценка по 95 560 оценённым заказам равна 4,16.</dd>
+          </div>
+          <div class="glossary__item">
+            <dt class="glossary__term">Продавец</dt>
+            <dd class="glossary__def">Независимый магазин или продавец, размещающий товары на витрине Olist под обезличенным кодом. Всего в окне зафиксированы 2 945 продавцов, но в каталог вынесены 625 магазинов с 30 и более заказами, формирующие 77,2 % выручки площадки.</dd>
+          </div>
+          <div class="glossary__item">
+            <dt class="glossary__term">Маркетплейс</dt>
+            <dd class="glossary__def">Электронная торговая площадка, объединяющая товары множества независимых продавцов в одном каталоге с единым оформлением заказа и приёмом оплаты. Платформа координирует расчёты и доставку, позволяя покупателю собрать в одной корзине товары разных магазинов.</dd>
+          </div>
+          <div class="glossary__item">
+            <dt class="glossary__term">Окно наблюдения</dt>
+            <dd class="glossary__def">Временной интервал с января 2017 по август 2018 года продолжительностью двадцать месяцев, отобранный для расчётов. Месяцы с неполной статистикой (менее 500 заказов в месяц) за 2016 год и осень 2018 года исключены из витрины.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="sources-section" aria-labelledby="sources-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="sources-title">Авторы, лицензии и источники изображений</h2>
+          <p class="section__lead">
+            Код веб-сервиса распространяется под лицензией <a href="LICENSE">MIT</a> (правообладатель Шойка Виталий), подготовленные данные в <code>data/</code> под лицензией CC BY-NC-SA 4.0, фотографии под Pexels License, диаграммы SVG под MIT.
+          </p>
+        </div>
+
+        <table class="data-table section__intro">
+          <thead class="data-table__head">
+            <tr>
+              <th class="data-table__header-cell" scope="col">Изображение</th>
+              <th class="data-table__header-cell" scope="col">Раздел сайта</th>
+              <th class="data-table__header-cell" scope="col">Автор</th>
+              <th class="data-table__header-cell" scope="col">Источник и лицензия</th>
+            </tr>
+          </thead>
+          <tbody class="data-table__body">
+            <tr class="data-table__row">
+              <td class="data-table__cell" data-label="Изображение"><code class="data-table__code">hero-warehouse</code></td>
+              <td class="data-table__cell" data-label="Раздел">Главная (первый экран)</td>
+              <td class="data-table__cell" data-label="Автор">Tiger Lily</td>
+              <td class="data-table__cell" data-label="Источник"><a href="https://www.pexels.com/photo/workers-walking-along-aisle-in-warehouse-4487383/">Pexels (Pexels License)</a></td>
+            </tr>
+            <tr class="data-table__row">
+              <td class="data-table__cell" data-label="Изображение"><code class="data-table__code">findings-delivery</code></td>
+              <td class="data-table__cell" data-label="Раздел">Главная («Находки»)</td>
+              <td class="data-table__cell" data-label="Автор">Kampus Production</td>
+              <td class="data-table__cell" data-label="Источник"><a href="https://www.pexels.com/photo/a-man-delivering-a-package-6682787/">Pexels (Pexels License)</a></td>
+            </tr>
+            <tr class="data-table__row">
+              <td class="data-table__cell" data-label="Изображение"><code class="data-table__code">cta-packing</code></td>
+              <td class="data-table__cell" data-label="Раздел">Главная (переход)</td>
+              <td class="data-table__cell" data-label="Автор">Tima Miroshnichenko</td>
+              <td class="data-table__cell" data-label="Источник"><a href="https://www.pexels.com/photo/person-putting-tape-on-a-cardboard-6169036/">Pexels (Pexels License)</a></td>
+            </tr>
+            <tr class="data-table__row">
+              <td class="data-table__cell" data-label="Изображение"><code class="data-table__code">sales-season</code></td>
+              <td class="data-table__cell" data-label="Раздел">Продажи</td>
+              <td class="data-table__cell" data-label="Автор">George Dolgikh</td>
+              <td class="data-table__cell" data-label="Источник"><a href="https://www.pexels.com/photo/several-gift-boxes-1666069/">Pexels (Pexels License)</a></td>
+            </tr>
+            <tr class="data-table__row">
+              <td class="data-table__cell" data-label="Изображение"><code class="data-table__code">logistics-truck</code></td>
+              <td class="data-table__cell" data-label="Раздел">Доставка</td>
+              <td class="data-table__cell" data-label="Автор">Tima Miroshnichenko</td>
+              <td class="data-table__cell" data-label="Источник"><a href="https://www.pexels.com/photo/man-pushing-trolley-with-big-boxes-6169660/">Pexels (Pexels License)</a></td>
+            </tr>
+            <tr class="data-table__row">
+              <td class="data-table__cell" data-label="Изображение"><code class="data-table__code">sellers-packing</code></td>
+              <td class="data-table__cell" data-label="Раздел">Продавцы и профиль</td>
+              <td class="data-table__cell" data-label="Автор">Kampus Production</td>
+              <td class="data-table__cell" data-label="Источник"><a href="https://www.pexels.com/photo/woman-sitting-at-the-table-and-packing-orders-7857532/">Pexels (Pexels License)</a></td>
+            </tr>
+            <tr class="data-table__row">
+              <td class="data-table__cell" data-label="Изображение"><code class="data-table__code">reviews-unboxing</code></td>
+              <td class="data-table__cell" data-label="Раздел">Отзывы</td>
+              <td class="data-table__cell" data-label="Автор">kaboompics</td>
+              <td class="data-table__cell" data-label="Источник"><a href="https://www.pexels.com/photo/man-unpacking-a-package-6958455/">Pexels (Pexels License)</a></td>
+            </tr>
+            <tr class="data-table__row">
+              <td class="data-table__cell" data-label="Изображение"><code class="data-table__code">about-analytics</code></td>
+              <td class="data-table__cell" data-label="Раздел">О данных</td>
+              <td class="data-table__cell" data-label="Автор">Kampus Production</td>
+              <td class="data-table__cell" data-label="Источник"><a href="https://www.pexels.com/photo/women-sitting-in-a-room-with-cardboard-boxes-and-using-a-laptop-7857540/">Pexels (Pexels License)</a></td>
+            </tr>
+            <tr class="data-table__row">
+              <td class="data-table__cell" data-label="Изображение"><code class="data-table__code">marketplace-flow.svg</code></td>
+              <td class="data-table__cell" data-label="Раздел">Главная (схема)</td>
+              <td class="data-table__cell" data-label="Автор">Автор проекта</td>
+              <td class="data-table__cell" data-label="Источник">Собственная векторная схема (<a href="LICENSE">MIT</a>)</td>
+            </tr>
+            <tr class="data-table__row">
+              <td class="data-table__cell" data-label="Изображение"><code class="data-table__code">olist-schema.svg</code></td>
+              <td class="data-table__cell" data-label="Раздел">О данных (схема)</td>
+              <td class="data-table__cell" data-label="Автор">Автор проекта</td>
+              <td class="data-table__cell" data-label="Источник">Собственная векторная схема (<a href="LICENSE">MIT</a>)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="cta__box cta__box--single">
+          <div>
+            <h3 class="cta__title">Перейти к обзорной витрине показателей</h3>
+            <p class="cta__text">
+              Все расчёты и ограничения учтены на страницах сервиса: можно вернуться на главную страницу и просмотреть основные показатели по набору.
+            </p>
+            <a class="button" href="index.html">Вернуться на главную страницу</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        Данные: <a class="footer__link" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Brazilian E-Commerce Public Dataset by Olist (Kaggle)</a>,
+        лицензия <a class="footer__link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
+      </p>
+      <p class="footer__text">
+        <a class="footer__link" href="about.html">О данных и источниках</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

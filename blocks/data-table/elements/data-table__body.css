@@ -1,0 +1,10 @@
+.data-table__body {
+  display: grid;
+  gap: var(--space-m);
+}
+
+@media (min-width: 768px) {
+  .data-table__body {
+    display: table-row-group;
+  }
+}
