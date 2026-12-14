@@ -1,0 +1,5 @@
+.cta__text {
+  margin: 0 0 var(--space-m);
+  font-size: var(--fs-body);
+  color: var(--color-muted);
+}

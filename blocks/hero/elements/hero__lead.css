@@ -1,0 +1,5 @@
+.hero__lead {
+  margin: 0 0 var(--space-l);
+  font-size: var(--fs-lead);
+  color: var(--color-muted);
+}

@@ -1,0 +1,6 @@
+.hero__stat-label {
+  display: block;
+  margin-top: var(--space-xs);
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+}
