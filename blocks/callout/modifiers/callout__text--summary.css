@@ -1,0 +1,6 @@
+.callout__text--summary {
+  margin-top: var(--space-m);
+  padding-top: var(--space-m);
+  border-top: 1px solid var(--color-border);
+  font-weight: var(--fw-medium);
+}

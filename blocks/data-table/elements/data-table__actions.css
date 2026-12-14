@@ -4,3 +4,7 @@
   gap: var(--space-s);
   align-items: center;
 }
+
+.data-table__actions .card__link {
+  margin-top: 0;
+}

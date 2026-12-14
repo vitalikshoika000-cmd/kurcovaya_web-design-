@@ -91,6 +91,7 @@
 @import url("../blocks/callout/callout.css");
 @import url("../blocks/callout/elements/callout__title.css");
 @import url("../blocks/callout/elements/callout__text.css");
+@import url("../blocks/callout/modifiers/callout__text--summary.css");
 /* data-table */
 @import url("../blocks/data-table/data-table.css");
 @import url("../blocks/data-table/elements/data-table__head.css");
