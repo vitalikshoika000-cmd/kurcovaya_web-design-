@@ -115,7 +115,7 @@
     if (noteEl && peakIdx >= 0 && months[peakIdx]) {
       noteEl.textContent =
         "Продавец " + seller.id.slice(0, 8) + " был активен " + activeMonths +
-        " месяцев из 20 и выполнил всего " + ordersText +
+        " " + utils.pluralMonths(activeMonths) + " из 20 и выполнил всего " + ordersText +
         ". Наибольший спрос пришёлся на " + utils.formatMonthLong(months[peakIdx]) +
         ", когда было доставлено " + utils.formatInt(peakVal) + " " + utils.pluralOrders(peakVal) + ".";
     }
@@ -291,7 +291,7 @@
         } else {
           utils.setStatus(
             statusEl,
-            "Показаны данные продавца #" + found.seller.id.slice(0, 8) + " (штат " + found.seller.state + ").",
+            "Показаны данные продавца #" + found.seller.id.slice(0, 8) + " (штат " + found.seller.state + "). Красный столбец — пиковый месяц.",
             false
           );
         }

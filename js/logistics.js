@@ -155,9 +155,18 @@
       }
     }
 
+    var hintParts = ["тёмный столбец — выбранный штат"];
+    if (metric === "late_share") {
+      hintParts.push("красный — просрочки выше 10 %");
+    }
+    if (filterMode === "all") {
+      hintParts.push("* — меньше 100 заказов");
+    }
+
     utils.setStatus(
       statusEl,
-      "Показаны " + items.length + " штатов; клик по столбцу открывает данные в панели ниже.",
+      "Показано " + items.length + " " + utils.pluralStates(items.length) +
+      " (" + hintParts.join(", ") + "). Клик по столбцу открывает детали ниже.",
       false
     );
 

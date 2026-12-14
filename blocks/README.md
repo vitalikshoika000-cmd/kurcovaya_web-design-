@@ -31,11 +31,11 @@ blocks/
 | `modal` | Оверлей и диалог модального окна (по умолчанию скрыт атрибутом `hidden`) | `modal__dialog`, `modal__title`, `modal__close` | `modal--open` |
 | `section` | Вертикальные отступы секции и шапка раздела | `section__header`, `section__title`, `section__lead`, `section__media`, `section__intro` | `section--surface` |
 | `grid` | Адаптивная сетка для карточек и двухколоночных секций | — | `grid--kpi`, `grid--three`, `grid--split`, `grid--split-lg` |
-| `hero` | Первый экран страницы с заголовком, лидом, ключевой цифрой, действиями и иллюстрацией | `hero__inner`, `hero__title`, `hero__lead`, `hero__stat`, `hero__stat-value`, `hero__stat-label`, `hero__actions`, `hero__image` | — |
+| `hero` | Первый экран страницы с заголовком, лидом, ключевой цифрой, действиями и иллюстрацией | `hero__inner`, `hero__title`, `hero__lead`, `hero__text`, `hero__stat`, `hero__stat-value`, `hero__stat-label`, `hero__actions`, `hero__image` | — |
 | `cta` | Завершающий блок перехода к следующему разделу | `cta__box`, `cta__title`, `cta__text`, `cta__image` | `cta__box--single` |
-| `toolbar` | Панель фильтров, сортировки и селектов перед таблицами и графиками | `toolbar__field`, `toolbar__label`, `toolbar__control`, `toolbar__meta` | — |
+| `toolbar` | Панель фильтров, сортировки и селектов перед таблицами и графиками | `toolbar__field`, `toolbar__label`, `toolbar__control`, `toolbar__check`, `toolbar__meta` | — |
 | `chart-box` | Контейнер графика Chart.js со статусом, горизонтальной прокруткой, динамической подписью и выводом | `chart-box__status`, `chart-box__scroll`, `chart-box__canvas-wrap`, `chart-box__dynamic`, `chart-box__note` | — |
-| `callout` | Методологическая врезка (как считалась выручка, что считать просрочкой, скрытые продавцы) | `callout__title`, `callout__text` | — |
+| `callout` | Методологическая врезка (как считалась выручка, что считать просрочкой, скрытые продавцы) | `callout__title`, `callout__text` | `callout__text--summary` |
 | `data-table` | Семантическая таблица продавцов: карточки на 320 px и таблица с 768 px | `data-table__head`, `data-table__body`, `data-table__row`, `data-table__header-cell`, `data-table__cell`, `data-table__code`, `data-table__actions` | — |
 | `pagination` | Панель постраничной навигации с информацией о странице и кнопками | `pagination__info`, `pagination__controls` | — |
 | `glossary` | Сетка терминов предметной области в две колонки на широких экранах | `glossary__item`, `glossary__term`, `glossary__def` | — |

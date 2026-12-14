@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -33,9 +34,17 @@
       <div class="hero__inner container">
         <div>
           <h1 class="hero__title" id="reviews-hero-title">Отзывы покупателей и влияние опозданий</h1>
-          <p class="hero__lead" id="reviews-story">
-            Почти восемь из десяти покупателей Olist оставляют высокие оценки: из 95 560 оценённых заказов 59,22 % получили пять баллов и ещё 19,72 % получили четвёрки, что даёт среднюю оценку 4,16. При этом на диаграмме заметен резкий пик единицы: минимальный балл поставлен в 9,75 % случаев (9 314 заказов), более чем втрое чаще двойки (3,05 %). Главная причина падения оценки связана с ожиданием доставки. Когда посылка приходит вовремя, средняя оценка держится на уровне 4,29 балла, но при опоздании свыше недели она снижается до 1,70 балла, а доля оценок 1 и 2 достигает 79,3 %.
-          </p>
+          <div id="reviews-story">
+            <p class="hero__lead">
+              Почти восемь из десяти покупателей Olist оставляют высокие оценки: из 95 560 оценённых заказов 59,22 % получили пять баллов и ещё 19,72 % получили четвёрки, что даёт среднюю оценку 4,16.
+            </p>
+            <p class="hero__text">
+              При этом на диаграмме заметен резкий пик единицы: минимальный балл поставлен в 9,75 % случаев (9 314 заказов), более чем втрое чаще двойки (3,05 %).
+            </p>
+            <p class="hero__text">
+              Главная причина падения оценки связана с ожиданием доставки. Когда посылка приходит вовремя, средняя оценка держится на уровне 4,29 балла, но при опоздании свыше недели она снижается до 1,70 балла, а доля оценок 1 и 2 достигает 79,3 %.
+            </p>
+          </div>
           <div class="hero__actions">
             <a class="button" href="#distribution-section">К распределению оценок</a>
             <a class="button button--secondary" href="#comments-section">Примеры комментариев</a>
@@ -58,13 +67,13 @@
         <div class="section__header">
           <h2 class="section__title" id="distribution-title">Распределение оценок от 1 до 5 баллов</h2>
           <p class="section__lead">
-            Итоги по последнему отзыву каждого из 95 560 оценённых заказов в файле <code>data/reviews.json</code> (ещё 643 заказа без оценки).
+            Итоги по последнему отзыву каждого из 95 560 оценённых заказов за 2017–2018 годы (ещё 643 заказа без оценки).
           </p>
         </div>
 
         <div class="chart-box">
           <p class="chart-box__status" id="distribution-status" aria-live="polite">
-            График подготовлен под загрузку данных из <code>data/reviews.json</code>.
+            Загрузка распределения оценок...
           </p>
           <div class="chart-box__scroll">
             <div class="chart-box__canvas-wrap">
@@ -103,7 +112,7 @@
 
         <div class="chart-box">
           <p class="chart-box__status" id="lateness-score-status" aria-live="polite">
-            Диаграмма подготовлена под загрузку групп просрочки из <code>data/reviews.json</code>.
+            Загрузка групп срока доставки...
           </p>
           <div class="chart-box__scroll">
             <div class="chart-box__canvas-wrap">
@@ -149,8 +158,14 @@
               <option value="ontime">Доставлены вовремя</option>
             </select>
           </div>
+          <div class="toolbar__field">
+            <label class="toolbar__check" for="comment-ru-only">
+              <input type="checkbox" id="comment-ru-only" name="comment-ru-only" checked>
+              <span>Только с переводом на русский (15)</span>
+            </label>
+          </div>
           <p class="toolbar__meta" id="comments-status" aria-live="polite">
-            Показаны 3 примера из 50 (полная выборка загружается из <code>data/reviews.json</code>).
+            Загрузка выборки комментариев...
           </p>
         </div>
 
@@ -205,7 +220,7 @@
       <h2 class="modal__title" id="modal-review-title">Полный текст отзыва <span data-modal-review="ref">#536c631d</span></h2>
       <button class="modal__close" type="button" aria-label="Закрыть окно">&times;</button>
       <p><strong>Оценка и доставка:</strong> <span data-modal-review="meta">1 из 5, штат RS, опоздание 2 дня</span>.</p>
-      <p><strong>Оригинал (португальский, <code>lang="pt"</code>):</strong></p>
+      <p><strong>Оригинал (португальский язык):</strong></p>
       <blockquote class="card__quote" lang="pt" data-modal-review="text">O produto foi encaminhado para cidade de destino no dia 31/03 e até o momento não recebi.</blockquote>
       <p><strong>Перевод на русский:</strong> <span data-modal-review="translation">Товар был направлен в город назначения 31.03, но до сих пор я его не получил.</span></p>
     </div>

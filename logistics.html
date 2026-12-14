@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -62,7 +63,7 @@
         <div class="section__header">
           <h2 class="section__title" id="states-title">Сравнение штатов по просрочкам и срокам</h2>
           <p class="section__lead">
-            Столбчатая диаграмма по <code>data/delivery-states.json</code>. Штаты с числом заказов меньше 100 (AC, AP, RR) помечаются как малая выборка и в основной рейтинг не включаются.
+            Сравнение сроков и доли задержек по штатам Бразилии. Штаты с числом заказов меньше 100 (AC, AP, RR) отмечены звёздочкой и в основной рейтинг не включаются.
           </p>
         </div>
 
@@ -97,7 +98,7 @@
 
         <div class="chart-box">
           <p class="chart-box__status" id="states-status" aria-live="polite">
-            Диаграмма подготовлена под загрузку данных из <code>data/delivery-states.json</code>; выбор столбца обновляет панель штата ниже.
+            Загрузка показателей по штатам...
           </p>
           <div class="chart-box__scroll">
             <div class="chart-box__canvas-wrap">
@@ -180,8 +181,8 @@
     <div class="modal__dialog">
       <h2 class="modal__title" id="modal-lateness-title">Что считать просрочкой</h2>
       <button class="modal__close" type="button" aria-label="Закрыть окно">&times;</button>
-      <p><strong>Отбор заказов:</strong> учитываются только заказы со статусом <code>delivered</code>, у которых заполнены дата покупки, дата фактического вручения и ожидаемая дата доставки (96 203 заказа в окне, 8 доставленных без дат исключены).</p>
-      <p><strong>Сравнение дат:</strong> ожидаемая дата в данных всегда имеет время <code>00:00:00</code>. Чтобы заказ, привезённый днём в обещанную дату, не попадал в опоздания, сравниваются календарные даты без времени: просрочка = <code>дата_доставки &gt; ожидаемая_дата</code> (разница 1 день и больше).</p>
+      <p><strong>Отбор заказов:</strong> учитываются только доставленные заказы, у которых заполнены дата покупки, дата фактического вручения и ожидаемая дата доставки (96 203 заказа в окне, 8 доставленных без дат исключены).</p>
+      <p><strong>Сравнение дат:</strong> в исходных данных ожидаемая дата всегда указана на полночь. Чтобы заказ, привезённый днём в обещанную дату, не попадал в опоздания, сравниваются календарные даты без времени: просрочкой считается доставка на следующий календарный день после ожидаемой даты или позже (разница 1 день и больше).</p>
       <p><strong>Срок доставки:</strong> разница между датой фактического вручения клиенту и датой покупки в днях (в среднем 12,5 дня по набору; отрицательных сроков нет).</p>
     </div>
   </div>

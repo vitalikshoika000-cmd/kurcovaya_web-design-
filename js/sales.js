@@ -62,12 +62,12 @@
           "Выручка за 2017 год составила " + utils.formatCurrency(totalRevenue, 2) +
           " (" + utils.formatInt(totalOrders) + " " + utils.pluralOrders(totalOrders) +
           ", средний чек " + utils.formatCurrency(avgCheck, 2) +
-          ", максимум в " + utils.formatMonthLong(peak.month) + " — " + utils.formatCurrency(peak.revenue, 2) + ").";
+          ", максимум в " + utils.formatMonthPrep(peak.month) + " — " + utils.formatCurrency(peak.revenue, 2) + ").";
       } else {
         captionEl.textContent =
           "Число заказов за 2017 год составило " + utils.formatInt(totalOrders) +
           " (выручка " + utils.formatCurrency(totalRevenue, 2) +
-          ", максимум в " + utils.formatMonthLong(peak.month) + " — " + utils.formatInt(peak.orders) + ").";
+          ", максимум в " + utils.formatMonthPrep(peak.month) + " — " + utils.formatInt(peak.orders) + ").";
       }
       return;
     }
@@ -128,7 +128,8 @@
     };
     utils.setStatus(
       statusEl,
-      "Показаны данные: " + (periodNames[period] || period) + " (" + filtered.length + " мес.).",
+      "Показаны данные: " + (periodNames[period] || period) + " (" + filtered.length + " " +
+      utils.pluralMonths(filtered.length) + "). Красный столбец — максимум периода.",
       false
     );
     updateMonthlyCaption(captionEl, allMonths, filtered, period, metric);
@@ -254,7 +255,7 @@
 
     utils.setStatus(
       statusEl,
-      "Показаны топ-" + topCats.length + " из " + allCats.length + " категорий.",
+      "Показаны топ-" + topCats.length + " из " + allCats.length + " категорий. Тёмный столбец — лидер рейтинга.",
       false
     );
 
