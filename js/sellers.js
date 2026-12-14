@@ -96,9 +96,9 @@
   function renderTable() {
     var tbody = document.getElementById("sellers-tbody");
     var statusEl = document.getElementById("sellers-status");
-    var infoEl = document.getElementById("pagination-info");
-    var prevBtn = document.getElementById("page-prev");
-    var nextBtn = document.getElementById("page-next");
+    var infoEls = document.querySelectorAll("[data-pagination-info]");
+    var prevBtns = document.querySelectorAll("[data-page-prev]");
+    var nextBtns = document.querySelectorAll("[data-page-next]");
     if (!tbody) return;
 
     var total = filteredSellers.length;
@@ -144,11 +144,16 @@
       }
     }
 
-    if (infoEl) {
-      infoEl.textContent = "Страница " + currentPage + " из " + totalPages + " (по " + PAGE_SIZE + " продавцов на странице)";
+    var pageText = "Страница " + currentPage + " из " + totalPages + " (по " + PAGE_SIZE + " продавцов на странице)";
+    for (var j = 0; j < infoEls.length; j++) {
+      infoEls[j].textContent = pageText;
     }
-    if (prevBtn) prevBtn.disabled = currentPage <= 1;
-    if (nextBtn) nextBtn.disabled = currentPage >= totalPages || total === 0;
+    for (var k = 0; k < prevBtns.length; k++) {
+      prevBtns[k].disabled = currentPage <= 1;
+    }
+    for (var m = 0; m < nextBtns.length; m++) {
+      nextBtns[m].disabled = currentPage >= totalPages || total === 0;
+    }
   }
 
   function applyFiltersAndSort() {
@@ -190,8 +195,9 @@
     var searchEl = document.getElementById("seller-search");
     var sortEl = document.getElementById("seller-sort");
     var scoreEl = document.getElementById("seller-score-filter");
-    var prevBtn = document.getElementById("page-prev");
-    var nextBtn = document.getElementById("page-next");
+    var prevBtns = document.querySelectorAll("[data-page-prev]");
+    var nextBtns = document.querySelectorAll("[data-page-next]");
+    var tableSection = document.getElementById("sellers-table-section");
     var tbody = document.getElementById("sellers-tbody");
     var statusEl = document.getElementById("sellers-status");
 
@@ -199,22 +205,30 @@
     if (sortEl) sortEl.addEventListener("change", applyFiltersAndSort);
     if (scoreEl) scoreEl.addEventListener("change", applyFiltersAndSort);
 
-    if (prevBtn) {
-      prevBtn.addEventListener("click", function () {
-        if (currentPage > 1) {
-          currentPage--;
-          renderTable();
-        }
-      });
+    function changePage(delta, scrollToTop) {
+      var totalPages = Math.max(1, Math.ceil(filteredSellers.length / PAGE_SIZE));
+      var nextPage = currentPage + delta;
+      if (nextPage < 1 || nextPage > totalPages) return;
+      currentPage = nextPage;
+      renderTable();
+      if (scrollToTop && tableSection && typeof tableSection.scrollIntoView === "function") {
+        tableSection.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     }
-    if (nextBtn) {
-      nextBtn.addEventListener("click", function () {
-        var totalPages = Math.max(1, Math.ceil(filteredSellers.length / PAGE_SIZE));
-        if (currentPage < totalPages) {
-          currentPage++;
-          renderTable();
-        }
-      });
+
+    for (var p = 0; p < prevBtns.length; p++) {
+      (function (btn) {
+        btn.addEventListener("click", function () {
+          changePage(-1, btn.id === "page-prev");
+        });
+      })(prevBtns[p]);
+    }
+    for (var n = 0; n < nextBtns.length; n++) {
+      (function (btn) {
+        btn.addEventListener("click", function () {
+          changePage(1, btn.id === "page-next");
+        });
+      })(nextBtns[n]);
     }
 
     if (tbody) {

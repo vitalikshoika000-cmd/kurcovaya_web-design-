@@ -108,6 +108,14 @@
           </p>
         </div>
 
+        <nav class="pagination section__intro" aria-label="Постраничная навигация над таблицей">
+          <p class="pagination__info" data-pagination-info>Страница 1 из 32 (по 20 продавцов на странице)</p>
+          <div class="pagination__controls">
+            <button class="button button--secondary" type="button" data-page-prev disabled>Предыдущая</button>
+            <button class="button" type="button" data-page-next>Следующая</button>
+          </div>
+        </nav>
+
         <table class="data-table" aria-describedby="sellers-status">
           <thead class="data-table__head">
             <tr>
@@ -218,11 +226,11 @@
         <div class="section__header">
           <h2 class="section__title" id="pagination-title">Навигация по страницам каталога</h2>
         </div>
-        <nav class="pagination" aria-label="Постраничная навигация каталога">
-          <p class="pagination__info" id="pagination-info">Страница 1 из 32 (по 20 продавцов на странице)</p>
+        <nav class="pagination" aria-label="Постраничная навигация под каталогом">
+          <p class="pagination__info" id="pagination-info" data-pagination-info>Страница 1 из 32 (по 20 продавцов на странице)</p>
           <div class="pagination__controls">
-            <button class="button button--secondary" type="button" id="page-prev" disabled>Предыдущая</button>
-            <button class="button" type="button" id="page-next">Следующая</button>
+            <button class="button button--secondary" type="button" id="page-prev" data-page-prev disabled>Предыдущая</button>
+            <button class="button" type="button" id="page-next" data-page-next>Следующая</button>
           </div>
         </nav>
       </div>
