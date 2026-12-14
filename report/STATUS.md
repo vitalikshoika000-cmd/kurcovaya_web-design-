@@ -13,7 +13,7 @@
 | 2.2 Дизайн | каркас | основа `docs/design.md`: контраст палитры, правила цветов, шрифты, шкала размеров, изображения (8 фото WebP и 2 SVG-схемы) |
 | 2.3 Функциональные возможности | не начат | |
 | 3.1 HTML и Nested БЭМ | каркас | свёрстаны все 7 страниц (`index`, `sales`, `logistics`, `sellers`, `seller`, `reviews`, `about`), 16 папок БЭМ-блоков в `blocks/` |
-| 3.2 CSS | каркас | `variables.css`, `base.css`, `style.css` (89 `@import`), адаптивность mobile-first `320/768/1280 px` проверена в Edge |
+| 3.2 CSS | каркас | `variables.css`, `base.css`, `style.css` (90 `@import`), адаптивность mobile-first `320/768/1280 px` проверена в Edge |
 | 3.3 JavaScript | каркас | реализованы 8 модулей (`utils`, `modal`, `index`, `sales`, `logistics`, `sellers`, `seller`, `reviews`), `fetch()`, Chart.js, фильтры, `localStorage`, ARIA-модалки |
 | 3.4 Тестирование и доступность | каркас | пройдена проверка всех 7 страниц в Edge (`320/768/1280 px`), HTML5/CSS3, WCAG AA, клавиатуры, фильтров и 4 модалок; добавлены `images/favicon.svg` (`0` 404), очистка текстов от технических путей и фильтр переводов на `reviews.html` |
 | Заключение | не начат | |

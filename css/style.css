@@ -60,6 +60,7 @@
 @import url("../blocks/hero/elements/hero__inner.css");
 @import url("../blocks/hero/elements/hero__title.css");
 @import url("../blocks/hero/elements/hero__lead.css");
+@import url("../blocks/hero/elements/hero__text.css");
 @import url("../blocks/hero/elements/hero__stat.css");
 @import url("../blocks/hero/elements/hero__stat-value.css");
 @import url("../blocks/hero/elements/hero__stat-label.css");
