@@ -1,0 +1,5 @@
+.chart-box__status {
+  margin: 0 0 var(--space-s);
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+}

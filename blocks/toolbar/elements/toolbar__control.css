@@ -1,0 +1,11 @@
+.toolbar__control {
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-s) var(--space-m);
+  border: 1.5px solid var(--color-control-border);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-text);
+  font-size: var(--fs-body);
+}
