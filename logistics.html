@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Доставка и просрочки по штатам: Olist Мониторинг</title>
+  <meta name="description" content="Сроки доставки и доля просрочек по 27 штатам Бразилии в наборе данных Olist за 2017–2018 годы.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="header__skip" href="#main">Перейти к содержанию</a>
+    <div class="header__inner container">
+      <a class="header__logo" href="index.html">Olist Мониторинг</a>
+      <nav class="header__nav" aria-label="Основное меню">
+        <ul class="header__list">
+          <li><a class="header__link" href="index.html">Главная</a></li>
+          <li><a class="header__link" href="sales.html">Продажи</a></li>
+          <li><a class="header__link header__link--active" href="logistics.html" aria-current="page">Доставка</a></li>
+          <li><a class="header__link" href="sellers.html">Продавцы</a></li>
+          <li><a class="header__link" href="reviews.html">Отзывы</a></li>
+          <li><a class="header__link" href="about.html">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="logistics-hero-title">
+      <div class="hero__inner container">
+        <div>
+          <h1 class="hero__title" id="logistics-hero-title">Сроки доставки и география опозданий</h1>
+          <p class="hero__lead">
+            Посылки Olist доставляются в 27 штатов Бразилии, но время в пути и частота задержек сильно различаются между крупными центрами юго-востока и отдалёнными северо-восточными штатами.
+          </p>
+          <div class="hero__stat">
+            <span class="hero__stat-value" data-kpi="avg-delivery-days">12,5 дня</span>
+            <span class="hero__stat-label">средний срок доставки по стране; 6,79 % заказов пришли позже ожидаемой даты</span>
+          </div>
+          <div class="hero__actions">
+            <a class="button" href="#states-section">К диаграмме штатов</a>
+            <button class="button button--secondary" type="button" data-modal-open="modal-lateness">Что считать просрочкой</button>
+          </div>
+        </div>
+        <img
+          class="hero__image"
+          src="images/logistics-truck-640.webp"
+          srcset="images/logistics-truck-640.webp 640w, images/logistics-truck-1280.webp 1280w"
+          sizes="(min-width: 768px) 42vw, 100vw"
+          alt="Курьер везёт тележку с большими коробками к грузовому фургону у склада"
+          width="1280"
+          height="844"
+        >
+      </div>
+    </section>
+
+    <section class="section" id="states-section" aria-labelledby="states-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="states-title">Сравнение штатов по просрочкам и срокам</h2>
+          <p class="section__lead">
+            Столбчатая диаграмма по <code>data/delivery-states.json</code>. Штаты с числом заказов меньше 100 (AC, AP, RR) помечаются как малая выборка и в основной рейтинг не включаются.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar__field">
+            <label class="toolbar__label" for="states-metric">Показатель на диаграмме</label>
+            <select class="toolbar__control" id="states-metric" name="states-metric">
+              <option value="late_share">Доля просрочек, %</option>
+              <option value="avg_delivery_days">Средний срок доставки, дни</option>
+              <option value="orders">Число заказов, шт.</option>
+            </select>
+          </div>
+          <div class="toolbar__field">
+            <label class="toolbar__label" for="states-filter">Фильтр штатов</label>
+            <select class="toolbar__control" id="states-filter" name="states-filter">
+              <option value="ranked">От 100 заказов (24 штата)</option>
+              <option value="all">Все 27 штатов</option>
+            </select>
+          </div>
+          <div class="toolbar__field">
+            <label class="toolbar__label" for="state-select">Штат для подробной панели</label>
+            <select class="toolbar__control" id="state-select" name="state-select">
+              <option value="AL">Алагоас (AL)</option>
+              <option value="MA">Мараньян (MA)</option>
+              <option value="SE">Сержипи (SE)</option>
+              <option value="RJ">Рио-де-Жанейро (RJ)</option>
+              <option value="MG">Минас-Жерайс (MG)</option>
+              <option value="SP">Сан-Паулу (SP)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chart-box">
+          <p class="chart-box__status" id="states-status" aria-live="polite">
+            Диаграмма подготовлена под загрузку данных из <code>data/delivery-states.json</code>; выбор столбца обновляет панель штата ниже.
+          </p>
+          <div class="chart-box__scroll">
+            <div class="chart-box__canvas-wrap">
+              <canvas id="states-chart" aria-label="Столбчатая диаграмма показателей доставки по штатам Бразилии"></canvas>
+            </div>
+          </div>
+          <p class="chart-box__dynamic" id="states-dynamic-caption">
+            Самая высокая доля просрочек среди 24 штатов с выборкой от 100 заказов зафиксирована в штате Алагоас (AL): 21,46 % при сроке доставки 24,5 дня.
+          </p>
+          <p class="chart-box__note" id="states-conclusion">
+            Доставка распределена по штатам крайне неравномерно. Лидерами по доле опозданий среди штатов с выборкой от 100 заказов стали Алагоас (21,46 % и 24,5 дня в пути), Мараньян (17,53 %) и Сержипи (15,36 %). Из крупных рынков выделяется Рио-де-Жанейро (12,14 % при 12 310 заказах), тогда как в Сан-Паулу задерживаются лишь 4,50 % посылок при сроке 8,7 дня.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="state-panel-section" aria-labelledby="state-panel-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="state-panel-title">Показатели выбранного штата: <span data-state="name">Алагоас (AL)</span></h2>
+          <p class="section__lead" id="state-panel-status" aria-live="polite">
+            Показаны данные для лидера по доле просрочек; при выборе другого штата на диаграмме или в списке значения обновляются.
+          </p>
+        </div>
+
+        <div class="grid grid--kpi">
+          <article class="card">
+            <h3 class="card__title">Заказы в штате</h3>
+            <p class="card__value" data-state="orders">396</p>
+            <p class="card__text">Выручка: <span data-state="revenue">78 805,73 R$</span> за 20 месяцев.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Средний срок доставки</h3>
+            <p class="card__value" data-state="days">24,5 дня</p>
+            <p class="card__text">Средний показатель по всей стране составляет 12,5 дня.</p>
+          </article>
+          <article class="card card--accent">
+            <span class="card__badge" data-state="badge">&#9650; Выше среднего по стране (6,79 %)</span>
+            <h3 class="card__title">Доля просрочек</h3>
+            <p class="card__value" data-state="late">21,46 %</p>
+            <p class="card__text">Доставка позже ожидаемой даты минимум на один календарный день.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Средняя оценка</h3>
+            <p class="card__value" data-state="score">3,85 из 5</p>
+            <p class="card__text">Средняя оценка по всей площадке составляет 4,16 балла.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lateness-callout-title">
+      <div class="container">
+        <div class="callout">
+          <h2 class="callout__title" id="lateness-callout-title">Что считать просрочкой</h2>
+          <p class="callout__text" id="lateness-callout-text">
+            В исходных таблицах Olist ожидаемая дата доставки записана без часов и минут на 00:00:00, поэтому просрочка определяется по календарным дням. Заказ, вручённый в течение ожидаемого дня, считается пришедшим вовремя, а опоздание фиксируется начиная со следующего дня. В расчёт берутся только доставленные заказы с обеими заполненными датами: 96 203 из 96 211 доставленных в окне.
+          </p>
+          <button class="button button--secondary" type="button" data-modal-open="modal-lateness">Подробное правило расчёта</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="logistics-cta-title">
+      <div class="container">
+        <div class="cta__box cta__box--single">
+          <div>
+            <h2 class="cta__title" id="logistics-cta-title">От географии доставки к показателям продавцов</h2>
+            <p class="cta__text">
+              Поток заказов сильно смещён к юго-востоку: один штат Сан-Паулу даёт 40 399 заказов (42,0 % всех доставок) при сроке 8,7 дня. Однако задержки зависят не только от региона покупателя, но и от скорости передачи посылок конкретными магазинами.
+            </p>
+            <a class="button" href="sellers.html">Перейти к каталогу продавцов</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal-lateness" role="dialog" aria-modal="true" aria-labelledby="modal-lateness-title" hidden>
+    <div class="modal__dialog">
+      <h2 class="modal__title" id="modal-lateness-title">Что считать просрочкой</h2>
+      <button class="modal__close" type="button" aria-label="Закрыть окно">&times;</button>
+      <p><strong>Отбор заказов:</strong> учитываются только заказы со статусом <code>delivered</code>, у которых заполнены дата покупки, дата фактического вручения и ожидаемая дата доставки (96 203 заказа в окне, 8 доставленных без дат исключены).</p>
+      <p><strong>Сравнение дат:</strong> ожидаемая дата в данных всегда имеет время <code>00:00:00</code>. Чтобы заказ, привезённый днём в обещанную дату, не попадал в опоздания, сравниваются календарные даты без времени: просрочка = <code>дата_доставки &gt; ожидаемая_дата</code> (разница 1 день и больше).</p>
+      <p><strong>Срок доставки:</strong> разница между датой фактического вручения клиенту и датой покупки в днях (в среднем 12,5 дня по набору; отрицательных сроков нет).</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        Данные: <a class="footer__link" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Brazilian E-Commerce Public Dataset by Olist (Kaggle)</a>,
+        лицензия <a class="footer__link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
+      </p>
+      <p class="footer__text">
+        <a class="footer__link" href="about.html">О данных и источниках</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/vendor/chart.umd.min.js" defer></script>
+</body>
+</html>
