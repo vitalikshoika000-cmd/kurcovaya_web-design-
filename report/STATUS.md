@@ -6,15 +6,15 @@
 |---|---|---|
 | Введение | готов | `chapters/00-vvedenie.md`, файл Word `vvedenie.docx`, сокращено до 1,5 страниц и разбито на четыре раздела по типовому плану; расчёты ссылаются на приложение А |
 | 1.1 Предметная область и аудитория | черновик | `chapters/11-analiz-oblasti.md`, файл Word `paragraf-1-1.docx`, таблица 1 внутри |
-| 1.2 Аналоги | готов | `chapters/12-analogi.md` и `figures/analogs/`, файл Word `analiz-saitov-analogov.docx`; итоги: Keepa 45, MPSTATS 41, Jungle Scout 37; проверка вопросов 2.3, 2.5, 3.2, 5.4, 5.5 открыта |
+| 1.2 Аналоги | готов | `chapters/12-analogi.md` и `figures/analogs/`, файл Word `analiz-saitov-analogov.docx`; итоги: Keepa 45, MPSTATS 41, Jungle Scout 37 |
 | 1.3 Датасет и предобработка | не начат | после Этапа 2, основа `docs/data-preparation.md` |
 | 1.4 Стек | черновик | `chapters/14-stek.md`, файл Word `paragraf-1-4.docx`, основа `docs/stack.md` |
 | 2.1 Архитектура и логическая структура | каркас | основа `docs/site-map.md`, осталась интеллект-карта |
 | 2.2 Дизайн | каркас | основа `docs/design.md`: контраст палитры, правила цветов, шрифты, шкала размеров, изображения (8 фото WebP и 2 SVG-схемы) |
 | 2.3 Функциональные возможности | не начат | |
-| 3.1 HTML и Nested БЭМ | каркас | свёрстаны все 7 страниц (`index`, `sales`, `logistics`, `sellers`, `seller`, `reviews`, `about`), 14 БЭМ-блоков в `blocks/` |
+| 3.1 HTML и Nested БЭМ | каркас | свёрстаны все 7 страниц (`index`, `sales`, `logistics`, `sellers`, `seller`, `reviews`, `about`), 16 папок БЭМ-блоков в `blocks/` |
 | 3.2 CSS | каркас | `variables.css`, `base.css`, `style.css` (88 `@import`), адаптивность mobile-first `320/768/1280 px` проверена в Edge |
-| 3.3 JavaScript | не начат | |
+| 3.3 JavaScript | каркас | реализованы 8 модулей (`utils`, `modal`, `index`, `sales`, `logistics`, `sellers`, `seller`, `reviews`), `fetch()`, Chart.js, фильтры, `localStorage`, ARIA-модалки |
 | 3.4 Тестирование и доступность | не начат | |
 | Заключение | не начат | |
 | Список литературы | не начат | 12-20 источников, ГОСТ Р 7.0.100-2018, электронных не больше 20% |

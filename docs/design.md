@@ -49,7 +49,7 @@
 - **Заголовки:** `Montserrat`, начертания `600` (SemiBold, `h3` и акценты) и `700` (Bold, `h1`, `h2`).
 - **Основной текст:** `Roboto`, начертания `400` (Regular, основной текст), `500` (Medium, элементы интерфейса и кнопки), `700` (Bold, выделения и заголовки таблиц).
 - **Запасной стек:** `Arial, sans-serif` (указан в `css/variables.css`).
-- **Лицензии:** по открытым сведениям Google Fonts оба семейства распространяются под лицензией SIL OFL 1.1 (Roboto исторически выходил под Apache 2.0, позже переведён на OFL 1.1). Требуется сверить текст лицензии перед финальной сдачей на страницах `https://fonts.google.com/specimen/Montserrat/license` и `https://fonts.google.com/specimen/Roboto/license`.
+- **Лицензии:** проверено 14.12.2026 на страницах `https://fonts.google.com/specimen/Montserrat/license` и `https://fonts.google.com/specimen/Roboto/license`: оба семейства распространяются под лицензией SIL Open Font License (OFL) 1.1.
 
 Подключение выполняется тегами `<link>` в `<head>` каждой HTML-страницы:
 

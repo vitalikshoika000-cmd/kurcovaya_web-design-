@@ -112,9 +112,9 @@ Jungle Scout набрал максимальную оценку за дизай�
 
 Рис. Б.1. MPSTATS, главная страница (https://mpstats.io)
 
-![Рис. Б.2. MPSTATS, внутренняя страница «Внешняя аналитика Ozon»](../figures/analogs/mpstats-inner.jpg)
+![Рис. Б.2. MPSTATS, внутренняя страница «Внешняя аналитика Ozon» (https://mpstats.io/instruments/ozon/analytics)](../figures/analogs/mpstats-inner.jpg)
 
-Рис. Б.2. MPSTATS, внутренняя страница «Внешняя аналитика Ozon»
+Рис. Б.2. MPSTATS, внутренняя страница «Внешняя аналитика Ozon» (https://mpstats.io/instruments/ozon/analytics)
 
 ![Рис. Б.3. Jungle Scout, главная страница (https://www.junglescout.com)](../figures/analogs/junglescout-main.jpg)
 
@@ -128,9 +128,9 @@ Jungle Scout набрал максимальную оценку за дизай�
 
 Рис. Б.5. Keepa, главная страница (https://keepa.com)
 
-![Рис. Б.6. Keepa, внутренняя страница графика цены товара](../figures/analogs/keepa-inner.jpg)
+![Рис. Б.6. Keepa, внутренняя страница графика цены товара (https://keepa.com/#!product/1-B0DZHR44J9)](../figures/analogs/keepa-inner.jpg)
 
-Рис. Б.6. Keepa, внутренняя страница графика цены товара
+Рис. Б.6. Keepa, внутренняя страница графика цены товара (https://keepa.com/#!product/1-B0DZHR44J9)
 
 [^1]: Адрес сайта: https://mpstats.io (дата обращения: 07.12.2026).
 

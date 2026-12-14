@@ -79,7 +79,7 @@
    "score": 1,
    "text": "O produto foi encaminhado para cidade de destino no dia 31/03 e até o momento não recebi.",
    "lang": "pt",
-   "ru": null,
+   "ru": "Товар был направлен в город назначения 31.03, но до сих пор я его не получил.",
    "is_late": true,
    "days_late": 2,
    "state": "RS"
@@ -112,7 +112,7 @@
    "score": 1,
    "text": "PRECISO COM URGÊNCIA DESTE PRODUTO, ESTA DEMORANDO DEMAIS, FAVOR ME RETORNAREM COM URGÊNCIA QUANTO A ESTA ENTREGA",
    "lang": "pt",
-   "ru": null,
+   "ru": "Товар нужен срочно, доставка затянулась слишком сильно. Прошу срочно связаться со мной по поводу этого заказа.",
    "is_late": true,
    "days_late": 11,
    "state": "RS"
@@ -156,7 +156,7 @@
    "score": 1,
    "text": "Descumprimento de entrega em produto alimentício ",
    "lang": "pt",
-   "ru": null,
+   "ru": "Нарушение сроков доставки пищевого продукта.",
    "is_late": true,
    "days_late": 6,
    "state": "SP"
@@ -200,7 +200,7 @@
    "score": 2,
    "text": "Deveria melhorar o prazo. Demora muito tempo para entregar a mercadoria. O produto permaneceu alguns dias parado e já podia ter sido encaminhado.",
    "lang": "pt",
-   "ru": null,
+   "ru": "Стоит улучшить сроки доставки: товар везут слишком долго. Посылка несколько дней пролежала без движения, хотя её уже можно было отправить.",
    "is_late": false,
    "days_late": -1,
    "state": "SC"
@@ -222,7 +222,7 @@
    "score": 2,
    "text": "Não recebi ainda os produtos por incompetência dos correios, não tem como avaliar da maneira que vocês pediram. Acho que vocês deveriam mudar a pesquisa. Tipo: se não, Porque?",
    "lang": "pt",
-   "ru": null,
+   "ru": "До сих пор не получил товары по вине почтовой службы, поэтому не могу оценить покупку так, как вы просите. Стоит изменить анкету и добавить вопрос: «Если не получили, то почему?»",
    "is_late": true,
    "days_late": 5,
    "state": "SP"
@@ -255,7 +255,7 @@
    "score": 2,
    "text": "tive problemas com a entrega a mercadoria não foi entrgue ",
    "lang": "pt",
-   "ru": null,
+   "ru": "Возникли проблемы с доставкой: товар так и не был доставлен.",
    "is_late": true,
    "days_late": 12,
    "state": "PE"
@@ -288,7 +288,7 @@
    "score": 3,
    "text": "Produto foi entregue no prazo previsto, ainda não foi testado para ser avaliado.",
    "lang": "pt",
-   "ru": null,
+   "ru": "Товар доставили в ожидаемый срок, но я ещё не успел его проверить, чтобы оценить.",
    "is_late": false,
    "days_late": -5,
    "state": "MG"
@@ -343,7 +343,7 @@
    "score": 3,
    "text": "A garrafa é igual o que pensei, mais não dura muito tempo quente o café ... cerca de 1 hora só mantém ",
    "lang": "pt",
-   "ru": null,
+   "ru": "Термос оказался таким, как я и представлял, но кофе в нём остаётся горячим недолго, примерно около часа.",
    "is_late": false,
    "days_late": -13,
    "state": "SP"
@@ -376,7 +376,7 @@
    "score": 3,
    "text": "o produto veio errado mas o fornecedor resolveu o problema de maneira rápida e gentil.",
    "lang": "pt",
-   "ru": null,
+   "ru": "Пришёл не тот товар, но продавец быстро и вежливо решил проблему.",
    "is_late": false,
    "days_late": -20,
    "state": "SP"
@@ -431,7 +431,7 @@
    "score": 4,
    "text": "otimo produto chegou antes do prazo, porem o frete muito caro",
    "lang": "pt",
-   "ru": null,
+   "ru": "Отличный товар, пришёл раньше срока, но доставка слишком дорогая.",
    "is_late": false,
    "days_late": -22,
    "state": "SP"
@@ -442,7 +442,7 @@
    "score": 4,
    "text": "atrasou a entrega 1 dia, porem acho que os correios não ajudam, e poderiam contratar uma empresa privada.",
    "lang": "pt",
-   "ru": null,
+   "ru": "Доставка опоздала на 1 день, но почтовая служба работает слабо; магазину стоило бы привлечь частного перевозчика.",
    "is_late": true,
    "days_late": 1,
    "state": "SP"
@@ -497,7 +497,7 @@
    "score": 4,
    "text": "Entregue antes do previsto, produto conforme o anuncio, a unica coisa que deixou a desejar foi a forma de embalagem para envio. Pois veio dentro de um envelope, sem nenhuma proteção. ",
    "lang": "pt",
-   "ru": null,
+   "ru": "Доставили раньше срока, товар соответствует описанию. Не понравилась только упаковка для пересылки: всё пришло в обычном конверте без какой-либо защиты.",
    "is_late": false,
    "days_late": -20,
    "state": "RJ"
@@ -508,7 +508,7 @@
    "score": 5,
    "text": "Apesar da maleta ser menor do que imaginei; fiquei satisfeita! Recomendo produto! ",
    "lang": "pt",
-   "ru": null,
+   "ru": "Хотя кейс оказался меньше, чем я представляла, я осталась довольна. Рекомендую этот товар.",
    "is_late": false,
    "days_late": -23,
    "state": "PA"
@@ -541,7 +541,7 @@
    "score": 5,
    "text": "Chegou antes do prazo e em perfeitas condições. Muito bem embalado.",
    "lang": "pt",
-   "ru": null,
+   "ru": "Пришло раньше срока и в идеальном состоянии. Очень хорошо упаковано.",
    "is_late": false,
    "days_late": -18,
    "state": "RJ"
@@ -607,7 +607,7 @@
    "score": 5,
    "text": "Entrega no prazo, produto muito bom pelo preço, recomendo a loja e o produto.",
    "lang": "pt",
-   "ru": null,
+   "ru": "Доставка в срок, за свою цену товар очень хороший. Рекомендую и магазин, и товар.",
    "is_late": false,
    "days_late": -8,
    "state": "SP"
