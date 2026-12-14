@@ -132,9 +132,13 @@
       if (total === 0) {
         utils.setStatus(statusEl, "Найдено 0 из " + allSellers.length + " продавцов.", false);
       } else {
+        var totalAbs = total % 100;
+        var totalWord = (totalAbs !== 11 && totalAbs % 10 === 1) ? "продавца" : "продавцов";
+        var rangeText = (start + 1 === end) ? String(end) : ((start + 1) + "–" + end);
         utils.setStatus(
           statusEl,
-          "Показаны " + (start + 1) + "–" + end + " из " + total + " продавцов (всего в каталоге " + allSellers.length + ").",
+          "Показано: " + rangeText + " из " + total + " " + totalWord +
+          " (всего в каталоге " + allSellers.length + ").",
           false
         );
       }

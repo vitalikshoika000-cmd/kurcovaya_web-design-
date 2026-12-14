@@ -7,7 +7,8 @@
   var STORAGE_KEYS = {
     latenessMetric: "olist.reviews.metric",
     scoreFilter: "olist.reviews.score",
-    lateFilter: "olist.reviews.late"
+    lateFilter: "olist.reviews.late",
+    ruOnly: "olist.reviews.ruOnly"
   };
 
   var reviewsData = null;
@@ -26,7 +27,7 @@
 
   function formatDelayLabel(comment) {
     if (!comment.is_late) return "Вовремя";
-    return "Опоздание " + utils.formatInt(comment.days_late) + " дн.";
+    return "Опоздание " + utils.formatInt(comment.days_late) + " " + utils.pluralDays(comment.days_late);
   }
 
   function fillReviewModal(comment) {
@@ -65,13 +66,13 @@
 
     utils.setStatus(
       statusEl,
-      "Показаны данные по " + utils.formatInt(ratedTotal) + " оценённым заказам.",
+      "Показаны данные по " + utils.formatInt(ratedTotal) + " оценённым заказам. Красные столбцы — оценки 1–2 балла, тёмные — 4–5 баллов.",
       false
     );
     if (captionEl) {
       captionEl.textContent =
         "Из " + utils.formatInt(ratedTotal) + " оценённых заказов оценки 4 и 5 баллов получили " +
-        utils.formatInt(goodOrders) + " заказов (" + utils.formatPercent(goodShare, 2) +
+        utils.formatInt(goodOrders) + " " + utils.pluralOrders(goodOrders) + " (" + utils.formatPercent(goodShare, 2) +
         "), а 1–2 балла составили " + utils.formatPercent(lowShare, 2) + ".";
     }
 
@@ -145,11 +146,11 @@
     var first = groups[0];
     var last = groups[groups.length - 1];
 
+    var totalInGroups = groups.reduce(function (s, g) { return s + (g.orders || 0); }, 0);
     utils.setStatus(
       statusEl,
-      "Показаны 4 группы срока доставки (" + utils.formatInt(
-        groups.reduce(function (s, g) { return s + (g.orders || 0); }, 0)
-      ) + " заказов).",
+      "Показаны 4 группы срока доставки (" + utils.formatInt(totalInGroups) + " " +
+      utils.pluralOrders(totalInGroups) + "). Тёмный столбец — вовремя, красные — задержка от 4 дней.",
       false
     );
 
@@ -280,15 +281,18 @@
     if (!reviewsData) return;
     var scoreSelect = document.getElementById("comment-score-filter");
     var lateSelect = document.getElementById("comment-late-filter");
+    var ruCheckbox = document.getElementById("comment-ru-only");
     var statusEl = document.getElementById("comments-status");
     var grid = document.getElementById("comments-grid");
     if (!grid) return;
 
     var scoreVal = scoreSelect ? scoreSelect.value : "all";
     var lateVal = lateSelect ? lateSelect.value : "all";
+    var ruOnly = ruCheckbox ? ruCheckbox.checked : false;
     var comments = Array.isArray(reviewsData.comments) ? reviewsData.comments : [];
 
     var filtered = comments.filter(function (c) {
+      if (ruOnly && !c.ru) return false;
       if (scoreVal !== "all" && String(c.score) !== scoreVal) return false;
       if (lateVal === "late" && !c.is_late) return false;
       if (lateVal === "ontime" && c.is_late) return false;
@@ -313,7 +317,8 @@
 
     utils.setStatus(
       statusEl,
-      "Показано " + filtered.length + " из " + comments.length + " комментариев (переведено на русский: " + translatedCount + ").",
+      "Показано " + filtered.length + " " + utils.pluralReviews(filtered.length) +
+      " из " + comments.length + " (с переводом на русский: " + translatedCount + ").",
       false
     );
   }
@@ -322,6 +327,7 @@
     var metricSelect = document.getElementById("lateness-review-metric");
     var scoreSelect = document.getElementById("comment-score-filter");
     var lateSelect = document.getElementById("comment-late-filter");
+    var ruCheckbox = document.getElementById("comment-ru-only");
     var grid = document.getElementById("comments-grid");
     var distStatusEl = document.getElementById("distribution-status");
 
@@ -336,6 +342,10 @@
     var savedLate = utils.storageGet(STORAGE_KEYS.lateFilter, null);
     if (lateSelect && savedLate && ["all", "late", "ontime"].indexOf(savedLate) !== -1) {
       lateSelect.value = savedLate;
+    }
+    var savedRuOnly = utils.storageGet(STORAGE_KEYS.ruOnly, null);
+    if (ruCheckbox && (savedRuOnly === "0" || savedRuOnly === "1")) {
+      ruCheckbox.checked = savedRuOnly === "1";
     }
 
     if (metricSelect) {
@@ -353,6 +363,12 @@
     if (lateSelect) {
       lateSelect.addEventListener("change", function () {
         utils.storageSet(STORAGE_KEYS.lateFilter, lateSelect.value);
+        renderComments();
+      });
+    }
+    if (ruCheckbox) {
+      ruCheckbox.addEventListener("change", function () {
+        utils.storageSet(STORAGE_KEYS.ruOnly, ruCheckbox.checked ? "1" : "0");
         renderComments();
       });
     }
