@@ -14,7 +14,7 @@
 | 2.3 Функциональные возможности | не начат | |
 | 3.1 HTML и Nested БЭМ | каркас | свёрстаны все 7 страниц (`index`, `sales`, `logistics`, `sellers`, `seller`, `reviews`, `about`), 16 папок БЭМ-блоков в `blocks/` |
 | 3.2 CSS | каркас | `variables.css`, `base.css`, `style.css` (88 `@import`), адаптивность mobile-first `320/768/1280 px` проверена в Edge |
-| 3.3 JavaScript | не начат | |
+| 3.3 JavaScript | каркас | реализованы 8 модулей (`utils`, `modal`, `index`, `sales`, `logistics`, `sellers`, `seller`, `reviews`), `fetch()`, Chart.js, фильтры, `localStorage`, ARIA-модалки |
 | 3.4 Тестирование и доступность | не начат | |
 | Заключение | не начат | |
 | Список литературы | не начат | 12-20 источников, ГОСТ Р 7.0.100-2018, электронных не больше 20% |
