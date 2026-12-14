@@ -12,7 +12,7 @@
 | `olist_sellers_dataset` | 3 095 | продавец | `seller_id`, `seller_zip_code_prefix`, `seller_city`, `seller_state` | каталог продавцов |
 | `olist_products_dataset` | 32 951 | товар | `product_id`, `product_category_name`, `product_name_lenght`, `product_description_lenght`, `product_photos_qty`, `product_weight_g`, `product_length_cm`, `product_height_cm`, `product_width_cm` | категории |
 | `product_category_name_translation` | 71 | категория | `product_category_name`, `product_category_name_english` | перевод названий категорий |
-| `olist_geolocation_dataset` | не проверялась | точка по почтовому префиксу | префикс индекса, широта, долгота, город, штат | в проекте, вероятно, не используется (решить на Этапе 2) |
+| `olist_geolocation_dataset` | не проверялась | точка по почтовому префиксу | префикс индекса, широта, долгота, город, штат | в проекте не используется (решено на Этапе 2: штаты берутся из таблиц клиентов и продавцов) |
 
 В названиях столбцов `product_name_lenght` и `product_description_lenght` опечатка в самом наборе, при обработке используются эти написания.
 
