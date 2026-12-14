@@ -72,9 +72,22 @@
     var groups = data && Array.isArray(data.by_lateness) ? data.by_lateness : [];
     var onTime = null;
     var overSeven = null;
+    var lateTotal = 0;
+    var hasLateGroups = false;
     for (var i = 0; i < groups.length; i++) {
-      if (groups[i].group === "вовремя") onTime = groups[i];
+      if (groups[i].group === "вовремя") {
+        onTime = groups[i];
+      } else if (utils.isValidNumber(groups[i].orders)) {
+        lateTotal += groups[i].orders;
+        hasLateGroups = true;
+      }
       if (groups[i].group === "больше 7 дней") overSeven = groups[i];
+    }
+    if (hasLateGroups) {
+      setText(
+        '[data-kpi="late-count"]',
+        "\u25B2 Опоздание: " + utils.formatInt(lateTotal) + " " + utils.pluralOrders(lateTotal)
+      );
     }
     if (onTime && overSeven) {
       var startScore = utils.formatNumber(onTime.avg_score, 2);
