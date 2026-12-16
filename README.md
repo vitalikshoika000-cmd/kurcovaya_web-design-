@@ -4,15 +4,41 @@
 
 ## Цель
 
-Многостраничный статический сайт, который показывает динамику продаж, доставку, продавцов и отзывы покупателей маркетплейса Olist на данных за 2017-2018 годы. *(период уточнить после выбора границы неполных месяцев)*
+Многостраничный статический веб-сервис для анализа продаж, сроков доставки, работы продавцов и отзывов покупателей бразильского маркетплейса Olist за 20 полных месяцев (январь 2017 — август 2018 года). Итоговые показатели по окну: `96 203` доставленных заказа, выручка `13 179,8 тыс. R$` (средний чек `137,00 R$`), доля просрочек `6,79 %`, средняя оценка `4,16`.
 
 ## Демо
 
-GitHub Pages: *(ссылка появится после публикации)*
+GitHub Pages: https://vitalikshoika000-cmd.github.io/kurcovaya_web-design-/
+
+## Локальный запуск
+
+Данные из `data/*.json` загружаются через `fetch()`, поэтому при открытии `index.html` двойным кликом как локального файла графики и таблицы не загрузятся из-за ограничений браузера. Для работы локально поднимите любой HTTP-сервер в корне репозитория:
+
+```bash
+python -m http.server 8000
+```
+
+Либо через Node.js:
+
+```bash
+npx serve .
+```
+
+Также подойдёт расширение **Live Server** в VS Code. После запуска откройте в браузере `http://localhost:8000`.
 
 ## Скриншоты
 
-*(добавить после вёрстки)*
+![Главная страница](docs/screenshots/index.png)
+*Главная страница: итоговые показатели, динамика заказов и выручки по месяцам*
+
+![Продажи по категориям](docs/screenshots/sales.png)
+*Раздел «Продажи»: фильтры периода и топ-15 категорий*
+
+![Каталог продавцов](docs/screenshots/sellers.png)
+*Раздел «Продавцы»: поиск, сортировка, фильтр по оценке и пагинация*
+
+![Доставка и логистика](docs/screenshots/logistics.png)
+*Раздел «Доставка»: сроки доставки и просрочки по 27 штатам Бразилии*
 
 ## Датасет
 
@@ -22,31 +48,70 @@ Brazilian E-Commerce Public Dataset by Olist: https://www.kaggle.com/datasets/ol
 
 ## Стек
 
-HTML5, CSS3 (Nested БЭМ, CSS-переменные), JavaScript без фреймворков, Chart.js, `fetch()` для загрузки JSON. Серверной части нет. Подготовка данных: Python в Google Colab.
+- HTML5 (семантическая разметка, ARIA для модальных окон и фильтров)
+- CSS3 (Nested БЭМ, CSS-переменные, адаптивная сетка 320 / 768 / 1280 px)
+- JavaScript (ES6+, без фреймворков, `fetch()` для загрузки JSON, `localStorage` для сохранения фильтров)
+- Chart.js 4.6.3 (подключён локально в `js/vendor/chart.umd.min.js`)
+- Python / Google Colab для подготовки агрегированных JSON из исходных CSV
 
 ## Структура репозитория
 
-- `index.html`, `sales.html`, `logistics.html`, `sellers.html`, `seller.html`, `reviews.html`, `about.html` (страницы)
-- `css/` (`style.css` только с `@import`, `variables.css`, `base.css`)
-- `blocks/` (стили блоков БЭМ: блок, `elements/`, `modifiers/`)
-- `data/` (JSON-файлы для сайта)
-- `images/` (изображения в WebP)
-- `docs/` (журнал работы, схема данных, формулы)
-- `report/` (пояснительная записка по разделам)
+- `index.html`, `sales.html`, `logistics.html`, `sellers.html`, `seller.html`, `reviews.html`, `about.html` — семь страниц сервиса
+- `css/` — точка входа `style.css` (только `@import`), `variables.css` и `base.css`
+- `blocks/` — стили 16 БЭМ-блоков (`elements/`, `modifiers/`)
+- `js/` — восемь клиентских модулей (`utils.js`, `modal.js` и скрипты страниц) + `vendor/chart.umd.min.js`
+- `data/` — пять агрегированных JSON-файлов (`monthly.json`, `categories.json`, `delivery-states.json`, `sellers.json`, `reviews.json`)
+- `images/` — оптимизированные фото в WebP (640/1280 и 400/800 px), две векторные SVG-схемы и `favicon.svg`
+- `notebooks/` — блокнот подготовки данных `olist_data_preparation.ipynb`
+- `docs/` — схема данных, формулы показателей, описание подготовки данных, дизайна и аналогов, скриншоты
+- `report/` — материалы пояснительной записки
 
 ## Подготовка данных
 
-*(шаги в Colab, ссылка на ноутбук, описание выборки)*
+Исходные CSV-файлы в репозиторий не загружаются. Вся обработка воспроизводится в Google Colab:
+
+- Блокнот: https://colab.research.google.com/github/vitalikshoika000-cmd/kurcovaya_web-design-/blob/main/notebooks/olist_data_preparation.ipynb
+
+Основные шаги обработки (подробно в `docs/data-preparation.md`):
+1. Загрузка 8 таблиц набора Olist (`olist_geolocation_dataset.csv` не используется).
+2. Фильтрация окна данных: январь 2017 — август 2018 (20 месяцев, порог >= 500 заказов в месяц; 99 092 заказа из 99 441).
+3. Отбор только доставленных заказов (`delivered`) с заполненными датами доставки — 96 203 заказа.
+4. Агрегация позиций и отзывов до уровня одного заказа без дублирования строк.
+5. Формирование 5 JSON-файлов в `data/`: 20 месяцев, 74 категории, 27 штатов, 625 продавцов (порог >= 30 заказов из 2 945) и 50 очищенных от личных данных комментариев (15 из них с переводом на русский).
 
 ## Формулы показателей
 
-*(выручка, средний чек, просрочка; указать, включена ли доставка в выручку; рабочий вариант в `docs/formulas.md`)*
+Подробная таблица расчётов хранится в `docs/formulas.md`. Все денежные суммы указаны в бразильских реалах (`R$`).
+
+| Показатель | Расчёт |
+|---|---|
+| Число заказов | Число уникальных доставленных `order_id` в окне данных |
+| Выручка | Сумма цен товаров (`price`) без учёта стоимости доставки (`INCLUDE_FREIGHT = False`) |
+| Средний чек | Выручка / число заказов |
+| Срок доставки (дни) | Фактическая дата доставки клиенту − дата покупки |
+| Просрочка | Фактическая дата доставки позже ожидаемой минимум на 1 календарный день |
+| Доля просрочек (%) | Просроченные заказы / все учитываемые заказы × 100 |
+| Средняя оценка | Среднее значение `review_score` (берётся последний отзыв по заказу) |
 
 ## Лицензии
 
-- Код: MIT, файл `LICENSE`.
-- Данные в `data/`: CC BY-NC-SA 4.0, как у исходного набора Olist (см. раздел «Датасет»).
+- Код и собственные векторные схемы: MIT (файл `LICENSE`).
+- Агрегированные данные в `data/`: CC BY-NC-SA 4.0 (как у исходного набора Olist).
+- Шрифты Montserrat и Roboto: SIL Open Font License 1.1 (Google Fonts).
+- Библиотека Chart.js: MIT.
 
 ## Источники изображений
 
-*(файл, источник, автор, лицензия; таблица ведётся в `images/README.md`)*
+Полная таблица с размерами и `alt`-описаниями ведётся в `images/README.md`.
+
+| Файл | Страница | Автор | Лицензия |
+|---|---|---|---|
+| `hero-warehouse-*.webp` | `index.html` | Tiger Lily (Pexels) | Pexels License |
+| `findings-delivery-*.webp` | `index.html` | Kampus Production (Pexels) | Pexels License |
+| `cta-packing-*.webp` | `index.html` | Tima Miroshnichenko (Pexels) | Pexels License |
+| `sales-season-*.webp` | `sales.html` | George Dolgikh (Pexels) | Pexels License |
+| `logistics-truck-*.webp` | `logistics.html` | Tima Miroshnichenko (Pexels) | Pexels License |
+| `sellers-packing-*.webp` | `sellers.html`, `seller.html` | Kampus Production (Pexels) | Pexels License |
+| `reviews-unboxing-*.webp` | `reviews.html` | kaboompics (Pexels) | Pexels License |
+| `about-analytics-*.webp` | `about.html` | Kampus Production (Pexels) | Pexels License |
+| `marketplace-flow.svg`, `olist-schema.svg`, `favicon.svg` | `index.html`, `about.html`, все страницы | Автор проекта | MIT |
