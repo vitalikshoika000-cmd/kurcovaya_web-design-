@@ -1,0 +1,5 @@
+.card__text {
+  margin: 0;
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+}

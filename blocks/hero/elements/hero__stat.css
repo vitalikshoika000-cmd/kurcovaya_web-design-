@@ -1,0 +1,8 @@
+.hero__stat {
+  display: inline-block;
+  margin-bottom: var(--space-l);
+  padding: var(--space-m) var(--space-l);
+  background-color: var(--color-bg);
+  border-left: 4px solid var(--color-secondary);
+  border-radius: var(--radius);
+}
