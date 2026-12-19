@@ -1,0 +1,12 @@
+.chart-box__canvas-wrap {
+  position: relative;
+  min-width: 520px;
+  height: 300px;
+}
+
+@media (min-width: 768px) {
+  .chart-box__canvas-wrap {
+    min-width: 0;
+    height: 360px;
+  }
+}

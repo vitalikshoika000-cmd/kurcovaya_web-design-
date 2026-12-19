@@ -1,0 +1,14 @@
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-m);
+  background-color: rgba(29, 53, 87, 0.6);
+}
+
+.modal[hidden] {
+  display: none;
+}

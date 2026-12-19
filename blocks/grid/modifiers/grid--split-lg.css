@@ -1,0 +1,9 @@
+.grid--split-lg {
+  align-items: center;
+}
+
+@media (min-width: 1280px) {
+  .grid--split-lg {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

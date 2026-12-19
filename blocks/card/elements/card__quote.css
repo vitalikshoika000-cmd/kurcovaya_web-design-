@@ -1,0 +1,9 @@
+.card__quote {
+  margin: 0 0 var(--space-m);
+  padding-left: var(--space-m);
+  border-left: 3px solid var(--color-secondary);
+  font-style: italic;
+  font-size: var(--fs-body);
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}

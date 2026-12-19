@@ -1,0 +1,7 @@
+.glossary__term {
+  margin: 0 0 var(--space-s);
+  font-family: var(--font-heading);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-semibold);
+  color: var(--color-primary);
+}

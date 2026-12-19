@@ -1,0 +1,10 @@
+.chart-box__dynamic {
+  margin: var(--space-m) 0 0;
+  padding: var(--space-s) var(--space-m);
+  background-color: var(--color-bg);
+  border-left: 4px solid var(--color-secondary);
+  border-radius: var(--radius);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  color: var(--color-text);
+}

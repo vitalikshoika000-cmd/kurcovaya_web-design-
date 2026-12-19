@@ -1,0 +1,5 @@
+.toolbar__label {
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  color: var(--color-text);
+}

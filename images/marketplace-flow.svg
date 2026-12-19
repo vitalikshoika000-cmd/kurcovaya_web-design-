@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="flow-title flow-desc">
+  <title id="flow-title">Как проходит заказ на маркетплейсе Olist</title>
+  <desc id="flow-desc">Схема из пяти шагов: покупатель, витрина Olist, продавец, доставка и отзыв покупателя за период январь 2017 — август 2018.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#457B9D"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="798" height="418" rx="12" fill="#F1FAEE" stroke="#C9D8DF" stroke-width="2"/>
+
+  <text x="36" y="40" font-family="Montserrat, Arial, sans-serif" font-size="20" font-weight="700" fill="#1D3557">Как проходит заказ на маркетплейсе Olist</text>
+  <text x="36" y="62" font-family="Roboto, Arial, sans-serif" font-size="14" fill="#4A5568">Пять этапов от оформления корзины до оценки доставки (96 203 учтённых заказа)</text>
+
+  <!-- Шаг 1 -->
+  <g>
+    <rect x="36" y="84" width="220" height="98" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <rect x="48" y="96" width="24" height="24" rx="6" fill="#457B9D"/>
+    <text x="60" y="113" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="82" y="113" font-family="Montserrat, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D3557">Покупатель</text>
+    <text x="48" y="140" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#1D3557">Выбирает товары на сайте</text>
+    <text x="48" y="160" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">27 штатов Бразилии</text>
+  </g>
+
+  <line x1="258" y1="133" x2="284" y2="133" stroke="#457B9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Шаг 2 -->
+  <g>
+    <rect x="290" y="84" width="220" height="98" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <rect x="302" y="96" width="24" height="24" rx="6" fill="#457B9D"/>
+    <text x="314" y="113" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="336" y="113" font-family="Montserrat, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D3557">Витрина Olist</text>
+    <text x="302" y="140" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#1D3557">Создаёт заказ и платежи</text>
+    <text x="302" y="160" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">13 179 777,95 R$ выручки</text>
+  </g>
+
+  <line x1="512" y1="133" x2="538" y2="133" stroke="#457B9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Шаг 3 -->
+  <g>
+    <rect x="544" y="84" width="220" height="98" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <rect x="556" y="96" width="24" height="24" rx="6" fill="#457B9D"/>
+    <text x="568" y="113" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="590" y="113" font-family="Montserrat, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D3557">Продавец</text>
+    <text x="556" y="140" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#1D3557">Собирает и сдаёт в доставку</text>
+    <text x="556" y="160" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">2 945 продавцов (625 от 30+)</text>
+  </g>
+
+  <!-- Переход к нижнему ряду -->
+  <path d="M 654 184 L 654 204 L 250 204 L 250 220" fill="none" stroke="#457B9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Шаг 4 -->
+  <g>
+    <rect x="130" y="226" width="240" height="104" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <rect x="130" y="226" width="5" height="104" rx="2" fill="#E63946"/>
+    <rect x="146" y="238" width="24" height="24" rx="6" fill="#1D3557"/>
+    <text x="158" y="255" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="180" y="255" font-family="Montserrat, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D3557">Доставка и срок</text>
+    <text x="146" y="282" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#1D3557">Сравнение с плановой датой</text>
+    <text x="146" y="304" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">В среднем 12,5 дн., опозданий 6,79 %</text>
+  </g>
+
+  <line x1="372" y1="278" x2="424" y2="278" stroke="#457B9D" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Шаг 5 -->
+  <g>
+    <rect x="430" y="226" width="240" height="104" rx="8" fill="#FFFFFF" stroke="#C9D8DF" stroke-width="1.5"/>
+    <rect x="442" y="238" width="24" height="24" rx="6" fill="#457B9D"/>
+    <text x="454" y="255" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">5</text>
+    <text x="476" y="255" font-family="Montserrat, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D3557">Отзыв и оценка</text>
+    <text x="442" y="282" font-family="Roboto, Arial, sans-serif" font-size="13" fill="#1D3557">Балл от 1 до 5 и комментарий</text>
+    <text x="442" y="304" font-family="Roboto, Arial, sans-serif" font-size="12" fill="#4A5568">Средняя оценка 4,16 (643 без оценки)</text>
+  </g>
+
+  <!-- Итоговая плашка -->
+  <rect x="36" y="352" width="728" height="44" rx="8" fill="#1D3557"/>
+  <text x="400" y="379" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="14" font-weight="500" fill="#F1FAEE">Период витрины: январь 2017 – август 2018 (20 полных месяцев), агрегация без дублей позиций</text>
+</svg>

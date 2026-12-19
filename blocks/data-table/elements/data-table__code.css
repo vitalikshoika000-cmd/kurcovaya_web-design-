@@ -1,0 +1,13 @@
+.data-table__code {
+  font-family: Consolas, monospace;
+  font-size: var(--fs-small);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 768px) {
+  .data-table .data-table__code {
+    white-space: nowrap;
+  }
+}

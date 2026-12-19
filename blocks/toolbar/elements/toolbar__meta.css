@@ -1,0 +1,6 @@
+.toolbar__meta {
+  margin: 0;
+  font-size: var(--fs-small);
+  color: var(--color-muted);
+  align-self: center;
+}

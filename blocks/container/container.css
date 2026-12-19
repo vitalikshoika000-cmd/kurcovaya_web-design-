@@ -1,0 +1,14 @@
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding-left: var(--space-m);
+  padding-right: var(--space-m);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--space-l);
+    padding-right: var(--space-l);
+  }
+}

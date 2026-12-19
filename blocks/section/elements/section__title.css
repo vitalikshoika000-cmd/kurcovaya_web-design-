@@ -1,0 +1,8 @@
+.section__title {
+  margin: 0 0 var(--space-s);
+  font-family: var(--font-heading);
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+  color: var(--color-text);
+}

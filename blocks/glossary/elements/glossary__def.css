@@ -1,0 +1,5 @@
+.glossary__def {
+  margin: 0;
+  font-size: var(--fs-small);
+  color: var(--color-text);
+}
