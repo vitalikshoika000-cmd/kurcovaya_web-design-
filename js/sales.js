@@ -8,7 +8,8 @@
     period: "olist.sales.period",
     metric: "olist.sales.metric",
     catLimit: "olist.sales.catLimit",
-    catMetric: "olist.sales.catMetric"
+    catMetric: "olist.sales.catMetric",
+    forecastGrowth: "olist.sales.forecastGrowth"
   };
 
   var monthlyData = null;
@@ -349,6 +350,61 @@
     });
   }
 
+  function setForecastField(key, text) {
+    var els = document.querySelectorAll('[data-forecast="' + key + '"]');
+    for (var i = 0; i < els.length; i++) {
+      els[i].textContent = text;
+    }
+  }
+
+  function renderForecast() {
+    var forecastPeriodSelect = document.getElementById("forecast-period");
+    var growthInput = document.getElementById("forecast-growth");
+    var statusEl = document.getElementById("forecast-status");
+    if (!forecastPeriodSelect || !growthInput) return;
+
+    var allMonths = monthlyData && Array.isArray(monthlyData.months) ? monthlyData.months : [];
+    var filtered = filterMonths(allMonths, forecastPeriodSelect.value);
+    if (filtered.length === 0) {
+      setForecastField("current", utils.MISSING_TEXT);
+      setForecastField("projected", utils.MISSING_TEXT);
+      setForecastField("delta", utils.MISSING_TEXT);
+      setForecastField("avg-check", utils.MISSING_TEXT);
+      return;
+    }
+
+    var currentRevenue = sumField(filtered, "revenue");
+    var totalOrders = sumField(filtered, "orders");
+    var avgCheck = totalOrders > 0 ? currentRevenue / totalOrders : null;
+
+    setForecastField("current", utils.formatCurrency(currentRevenue, 2));
+    setForecastField("avg-check", utils.formatCurrency(avgCheck, 2));
+
+    var rawGrowth = String(growthInput.value || "").trim().replace(",", ".");
+    var growth = rawGrowth === "" ? NaN : Number(rawGrowth);
+    if (!utils.isValidNumber(growth) || growth < -90 || growth > 500) {
+      if (statusEl) {
+        statusEl.hidden = false;
+        utils.setStatus(statusEl, "Введите процент роста от -90 до 500.", true);
+      }
+      setForecastField("projected", utils.MISSING_TEXT);
+      setForecastField("delta", utils.MISSING_TEXT);
+      return;
+    }
+
+    if (statusEl) {
+      statusEl.hidden = true;
+      utils.setStatus(statusEl, "", false);
+    }
+
+    var projected = currentRevenue * (1 + growth / 100);
+    var delta = projected - currentRevenue;
+    var sign = delta > 0 ? "+" : "";
+
+    setForecastField("projected", utils.formatCurrency(projected, 2));
+    setForecastField("delta", sign + utils.formatCurrency(delta, 2));
+  }
+
   function restoreSelect(selectEl, storageKey, allowed) {
     if (!selectEl) return;
     var saved = utils.storageGet(storageKey, null);
@@ -362,16 +418,48 @@
     var metricSelect = document.getElementById("metric-filter");
     var catLimitSelect = document.getElementById("category-limit");
     var catMetricSelect = document.getElementById("category-metric");
+    var forecastPeriodSelect = document.getElementById("forecast-period");
+    var forecastGrowthInput = document.getElementById("forecast-growth");
 
     restoreSelect(periodSelect, STORAGE_KEYS.period, ["all", "2017", "2018"]);
     restoreSelect(metricSelect, STORAGE_KEYS.metric, ["revenue", "orders"]);
     restoreSelect(catLimitSelect, STORAGE_KEYS.catLimit, ["10", "15"]);
     restoreSelect(catMetricSelect, STORAGE_KEYS.catMetric, ["revenue", "orders"]);
 
+    if (forecastPeriodSelect && periodSelect) {
+      forecastPeriodSelect.value = periodSelect.value;
+    }
+    if (forecastGrowthInput) {
+      var savedGrowth = utils.storageGet(STORAGE_KEYS.forecastGrowth, null);
+      if (savedGrowth !== null && savedGrowth !== "") {
+        var parsedGrowth = Number(String(savedGrowth).replace(",", "."));
+        if (utils.isValidNumber(parsedGrowth) && parsedGrowth >= -90 && parsedGrowth <= 500) {
+          forecastGrowthInput.value = String(parsedGrowth);
+        }
+      }
+    }
+
     if (periodSelect) {
       periodSelect.addEventListener("change", function () {
         utils.storageSet(STORAGE_KEYS.period, periodSelect.value);
+        if (forecastPeriodSelect) forecastPeriodSelect.value = periodSelect.value;
         renderMonthly();
+        renderForecast();
+      });
+    }
+    if (forecastPeriodSelect) {
+      forecastPeriodSelect.addEventListener("change", function () {
+        renderForecast();
+      });
+    }
+    if (forecastGrowthInput) {
+      forecastGrowthInput.addEventListener("input", function () {
+        var raw = String(forecastGrowthInput.value || "").trim().replace(",", ".");
+        var val = raw === "" ? NaN : Number(raw);
+        if (utils.isValidNumber(val) && val >= -90 && val <= 500) {
+          utils.storageSet(STORAGE_KEYS.forecastGrowth, val);
+        }
+        renderForecast();
       });
     }
     if (metricSelect) {
@@ -400,6 +488,7 @@
       .then(function (data) {
         monthlyData = data;
         renderMonthly();
+        renderForecast();
       })
       .catch(function () {});
 

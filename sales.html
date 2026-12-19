@@ -47,6 +47,7 @@
           </div>
           <div class="hero__actions">
             <a class="button" href="#monthly-section">К графику по месяцам</a>
+            <button class="button button--secondary" type="button" data-modal-open="modal-forecast">Калькулятор прогноза</button>
             <button class="button button--secondary" type="button" data-modal-open="modal-metrics">Расшифровка показателей</button>
           </div>
         </div>
@@ -190,6 +191,39 @@
       <p><strong>Средний чек:</strong> выручка, делённая на число учтённых заказов (<code>13 179 777,95 / 96 203 = 137,00 R$</code>).</p>
       <p><strong>Доля просрочек:</strong> процент заказов, доставленных позже ожидаемой даты минимум на один календарный день (<code>6 531 / 96 203 = 6,79 %</code>).</p>
       <p><strong>Средняя оценка:</strong> среднее арифметическое последнего отзыва по каждому из 95 560 оценённых заказов.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-forecast" role="dialog" aria-modal="true" aria-labelledby="modal-forecast-title" hidden>
+    <div class="modal__dialog">
+      <h2 class="modal__title" id="modal-forecast-title">Калькулятор прогноза выручки</h2>
+      <button class="modal__close" type="button" aria-label="Закрыть окно">&times;</button>
+      <div class="toolbar">
+        <div class="toolbar__field">
+          <label class="toolbar__label" for="forecast-period">Базовый период</label>
+          <select class="toolbar__control" id="forecast-period" name="forecast-period">
+            <option value="all">Все 20 мес. (2017–2018)</option>
+            <option value="2017">2017 год (12 мес.)</option>
+            <option value="2018">2018 год (янв–авг)</option>
+          </select>
+        </div>
+        <div class="toolbar__field">
+          <label class="toolbar__label" for="forecast-growth">Ожидаемый рост выручки, %</label>
+          <input class="toolbar__control" id="forecast-growth" name="forecast-growth" type="number" value="10" min="-90" max="500" step="1">
+        </div>
+      </div>
+      <div id="forecast-output" aria-live="polite">
+        <p class="chart-box__status" id="forecast-status" hidden></p>
+        <p class="chart-box__dynamic">
+          Ожидаемая выручка: <strong data-forecast="projected">нет данных</strong>
+        </p>
+        <p><strong>Текущая выручка периода:</strong> <span data-forecast="current">нет данных</span></p>
+        <p><strong>Изменение выручки:</strong> <span data-forecast="delta">нет данных</span></p>
+        <p><strong>Средний чек периода:</strong> <span data-forecast="avg-check">нет данных</span></p>
+      </div>
+      <p class="card__text">
+        Формулы расчёта: прогноз выручки = текущая выручка × (1 + рост / 100); средний чек = выручка / число заказов. Ввод допускается в диапазоне от −90 % до +500 %.
+      </p>
     </div>
   </div>
 
