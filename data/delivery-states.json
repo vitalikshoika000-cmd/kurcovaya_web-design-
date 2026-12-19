@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "currency": "R$",
+  "window": [
+   "2017-01",
+   "2018-08"
+  ],
+  "min_orders_for_ranking": 100,
+  "source": "Olist, CC BY-NC-SA 4.0"
+ },
+ "states": [
+  {
+   "state": "SP",
+   "orders": 40399,
+   "avg_delivery_days": 8.7,
+   "late_share": 4.5,
+   "avg_score": 4.25,
+   "revenue": 5054516.95,
+   "name": "Сан-Паулу",
+   "few_orders": false
+  },
+  {
+   "state": "RJ",
+   "orders": 12310,
+   "avg_delivery_days": 15.3,
+   "late_share": 12.14,
+   "avg_score": 3.97,
+   "revenue": 1751433.85,
+   "name": "Рио-де-Жанейро",
+   "few_orders": false
+  },
+  {
+   "state": "MG",
+   "orders": 11319,
+   "avg_delivery_days": 12.0,
+   "late_share": 4.59,
+   "avg_score": 4.19,
+   "revenue": 1548206.88,
+   "name": "Минас-Жерайс",
+   "few_orders": false
+  },
+  {
+   "state": "RS",
+   "orders": 5327,
+   "avg_delivery_days": 15.3,
+   "late_share": 6.1,
+   "avg_score": 4.19,
+   "revenue": 726194.92,
+   "name": "Риу-Гранди-ду-Сул",
+   "few_orders": false
+  },
+  {
+   "state": "PR",
+   "orders": 4903,
+   "avg_delivery_days": 12.0,
+   "late_share": 4.06,
+   "avg_score": 4.24,
+   "revenue": 664048.0,
+   "name": "Парана",
+   "few_orders": false
+  },
+  {
+   "state": "SC",
+   "orders": 3537,
+   "avg_delivery_days": 14.9,
+   "late_share": 8.23,
+   "avg_score": 4.13,
+   "revenue": 504774.07,
+   "name": "Санта-Катарина",
+   "few_orders": false
+  },
+  {
+   "state": "BA",
+   "orders": 3253,
+   "avg_delivery_days": 19.3,
+   "late_share": 12.17,
+   "avg_score": 3.93,
+   "revenue": 493339.26,
+   "name": "Баия",
+   "few_orders": false
+  },
+  {
+   "state": "DF",
+   "orders": 2074,
+   "avg_delivery_days": 12.9,
+   "late_share": 5.69,
+   "avg_score": 4.13,
+   "revenue": 295454.64,
+   "name": "Федеральный округ",
+   "few_orders": false
+  },
+  {
+   "state": "ES",
+   "orders": 1992,
+   "avg_delivery_days": 15.8,
+   "late_share": 10.74,
+   "avg_score": 4.08,
+   "revenue": 267783.66,
+   "name": "Эспириту-Санту",
+   "few_orders": false
+  },
+  {
+   "state": "GO",
+   "orders": 1950,
+   "avg_delivery_days": 15.6,
+   "late_share": 6.56,
+   "avg_score": 4.1,
+   "revenue": 281932.21,
+   "name": "Гояс",
+   "few_orders": false
+  },
+  {
+   "state": "PE",
+   "orders": 1587,
+   "avg_delivery_days": 18.4,
+   "late_share": 9.64,
+   "avg_score": 4.08,
+   "revenue": 250639.89,
+   "name": "Пернамбуку",
+   "few_orders": false
+  },
+  {
+   "state": "CE",
+   "orders": 1273,
+   "avg_delivery_days": 21.2,
+   "late_share": 13.83,
+   "avg_score": 3.94,
+   "revenue": 218107.7,
+   "name": "Сеара",
+   "few_orders": false
+  },
+  {
+   "state": "PA",
+   "orders": 942,
+   "avg_delivery_days": 23.8,
+   "late_share": 11.25,
+   "avg_score": 3.91,
+   "revenue": 173382.99,
+   "name": "Пара",
+   "few_orders": false
+  },
+  {
+   "state": "MT",
+   "orders": 885,
+   "avg_delivery_days": 18.1,
+   "late_share": 5.99,
+   "avg_score": 4.14,
+   "revenue": 152143.82,
+   "name": "Мату-Гросу",
+   "few_orders": false
+  },
+  {
+   "state": "MA",
+   "orders": 713,
+   "avg_delivery_days": 21.5,
+   "late_share": 17.53,
+   "avg_score": 3.83,
+   "revenue": 116305.12,
+   "name": "Мараньян",
+   "few_orders": false
+  },
+  {
+   "state": "MS",
+   "orders": 701,
+   "avg_delivery_days": 15.6,
+   "late_share": 9.7,
+   "avg_score": 4.16,
+   "revenue": 115429.97,
+   "name": "Мату-Гросу-ду-Сул",
+   "few_orders": false
+  },
+  {
+   "state": "PB",
+   "orders": 516,
+   "avg_delivery_days": 20.4,
+   "late_share": 10.47,
+   "avg_score": 4.07,
+   "revenue": 112536.92,
+   "name": "Параиба",
+   "few_orders": false
+  },
+  {
+   "state": "PI",
+   "orders": 475,
+   "avg_delivery_days": 19.4,
+   "late_share": 13.89,
+   "avg_score": 3.99,
+   "revenue": 84511.0,
+   "name": "Пиауи",
+   "few_orders": false
+  },
+  {
+   "state": "RN",
+   "orders": 470,
+   "avg_delivery_days": 19.2,
+   "late_share": 9.36,
+   "avg_score": 4.14,
+   "revenue": 81376.97,
+   "name": "Риу-Гранди-ду-Норти",
+   "few_orders": false
+  },
+  {
+   "state": "AL",
+   "orders": 396,
+   "avg_delivery_days": 24.5,
+   "late_share": 21.46,
+   "avg_score": 3.85,
+   "revenue": 78805.73,
+   "name": "Алагоас",
+   "few_orders": false
+  },
+  {
+   "state": "SE",
+   "orders": 332,
+   "avg_delivery_days": 21.4,
+   "late_share": 15.36,
+   "avg_score": 3.9,
+   "revenue": 56288.74,
+   "name": "Сержипи",
+   "few_orders": false
+  },
+  {
+   "state": "TO",
+   "orders": 274,
+   "avg_delivery_days": 17.7,
+   "late_share": 9.85,
+   "avg_score": 4.15,
+   "revenue": 48402.51,
+   "name": "Токантинс",
+   "few_orders": false
+  },
+  {
+   "state": "RO",
+   "orders": 243,
+   "avg_delivery_days": 19.4,
+   "late_share": 2.88,
+   "avg_score": 4.17,
+   "revenue": 45682.76,
+   "name": "Рондония",
+   "few_orders": false
+  },
+  {
+   "state": "AM",
+   "orders": 145,
+   "avg_delivery_days": 26.4,
+   "late_share": 2.76,
+   "avg_score": 4.24,
+   "revenue": 22155.84,
+   "name": "Амазонас",
+   "few_orders": false
+  },
+  {
+   "state": "AC",
+   "orders": 80,
+   "avg_delivery_days": 21.0,
+   "late_share": 3.75,
+   "avg_score": 4.09,
+   "revenue": 15930.97,
+   "name": "Акри",
+   "few_orders": true
+  },
+  {
+   "state": "AP",
+   "orders": 67,
+   "avg_delivery_days": 27.2,
+   "late_share": 2.99,
+   "avg_score": 4.24,
+   "revenue": 13374.81,
+   "name": "Амапа",
+   "few_orders": true
+  },
+  {
+   "state": "RR",
+   "orders": 40,
+   "avg_delivery_days": 29.9,
+   "late_share": 12.5,
+   "avg_score": 3.9,
+   "revenue": 7017.77,
+   "name": "Рорайма",
+   "few_orders": true
+  }
+ ]
+}
