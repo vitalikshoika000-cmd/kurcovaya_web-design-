@@ -1,0 +1,10 @@
+.data-table__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+  align-items: center;
+}
+
+.data-table__actions .card__link {
+  margin-top: 0;
+}

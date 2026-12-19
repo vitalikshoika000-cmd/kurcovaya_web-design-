@@ -1,0 +1,12 @@
+.glossary {
+  margin: 0;
+  display: grid;
+  gap: var(--space-m);
+}
+
+@media (min-width: 768px) {
+  .glossary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-l);
+  }
+}

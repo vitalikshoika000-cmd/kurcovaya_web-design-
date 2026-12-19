@@ -1,0 +1,7 @@
+.chart-box {
+  min-width: 0;
+  padding: var(--space-l);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
