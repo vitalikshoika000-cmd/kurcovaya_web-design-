@@ -1,0 +1,109 @@
+/* Единая точка входа стилей: переменные, база и блоки БЭМ. */
+@import url("variables.css");
+@import url("base.css");
+
+/* container */
+@import url("../blocks/container/container.css");
+
+/* header */
+@import url("../blocks/header/header.css");
+@import url("../blocks/header/elements/header__skip.css");
+@import url("../blocks/header/elements/header__inner.css");
+@import url("../blocks/header/elements/header__logo.css");
+@import url("../blocks/header/elements/header__nav.css");
+@import url("../blocks/header/elements/header__list.css");
+@import url("../blocks/header/elements/header__link.css");
+@import url("../blocks/header/modifiers/header__link--active.css");
+/* footer */
+@import url("../blocks/footer/footer.css");
+@import url("../blocks/footer/elements/footer__text.css");
+@import url("../blocks/footer/elements/footer__link.css");
+/* button */
+@import url("../blocks/button/button.css");
+@import url("../blocks/button/modifiers/button--secondary.css");
+/* card */
+@import url("../blocks/card/card.css");
+@import url("../blocks/card/elements/card__title.css");
+@import url("../blocks/card/elements/card__value.css");
+@import url("../blocks/card/elements/card__text.css");
+@import url("../blocks/card/elements/card__badge.css");
+@import url("../blocks/card/elements/card__link.css");
+@import url("../blocks/card/elements/card__quote.css");
+@import url("../blocks/card/elements/card__meta.css");
+@import url("../blocks/card/modifiers/card--accent.css");
+/* modal */
+@import url("../blocks/modal/modal.css");
+@import url("../blocks/modal/elements/modal__dialog.css");
+@import url("../blocks/modal/elements/modal__title.css");
+@import url("../blocks/modal/elements/modal__close.css");
+@import url("../blocks/modal/modifiers/modal--open.css");
+/* section */
+@import url("../blocks/section/section.css");
+@import url("../blocks/section/elements/section__header.css");
+@import url("../blocks/section/elements/section__title.css");
+@import url("../blocks/section/elements/section__lead.css");
+@import url("../blocks/section/elements/section__media.css");
+@import url("../blocks/section/elements/section__intro.css");
+@import url("../blocks/section/modifiers/section--surface.css");
+/* grid */
+@import url("../blocks/grid/grid.css");
+@import url("../blocks/grid/modifiers/grid--kpi.css");
+@import url("../blocks/grid/modifiers/grid--three.css");
+@import url("../blocks/grid/modifiers/grid--split.css");
+@import url("../blocks/grid/modifiers/grid--split-lg.css");
+/* hero */
+@import url("../blocks/hero/hero.css");
+@import url("../blocks/hero/elements/hero__inner.css");
+@import url("../blocks/hero/elements/hero__title.css");
+@import url("../blocks/hero/elements/hero__lead.css");
+@import url("../blocks/hero/elements/hero__text.css");
+@import url("../blocks/hero/elements/hero__stat.css");
+@import url("../blocks/hero/elements/hero__stat-value.css");
+@import url("../blocks/hero/elements/hero__stat-label.css");
+@import url("../blocks/hero/elements/hero__actions.css");
+@import url("../blocks/hero/elements/hero__image.css");
+/* cta */
+@import url("../blocks/cta/cta.css");
+@import url("../blocks/cta/elements/cta__box.css");
+@import url("../blocks/cta/elements/cta__title.css");
+@import url("../blocks/cta/elements/cta__text.css");
+@import url("../blocks/cta/elements/cta__image.css");
+@import url("../blocks/cta/modifiers/cta__box--single.css");
+/* toolbar */
+@import url("../blocks/toolbar/toolbar.css");
+@import url("../blocks/toolbar/elements/toolbar__field.css");
+@import url("../blocks/toolbar/elements/toolbar__label.css");
+@import url("../blocks/toolbar/elements/toolbar__control.css");
+@import url("../blocks/toolbar/elements/toolbar__check.css");
+@import url("../blocks/toolbar/elements/toolbar__meta.css");
+/* chart-box */
+@import url("../blocks/chart-box/chart-box.css");
+@import url("../blocks/chart-box/elements/chart-box__status.css");
+@import url("../blocks/chart-box/elements/chart-box__scroll.css");
+@import url("../blocks/chart-box/elements/chart-box__canvas-wrap.css");
+@import url("../blocks/chart-box/elements/chart-box__dynamic.css");
+@import url("../blocks/chart-box/elements/chart-box__note.css");
+/* callout */
+@import url("../blocks/callout/callout.css");
+@import url("../blocks/callout/elements/callout__title.css");
+@import url("../blocks/callout/elements/callout__text.css");
+@import url("../blocks/callout/modifiers/callout__text--summary.css");
+/* data-table */
+@import url("../blocks/data-table/data-table.css");
+@import url("../blocks/data-table/elements/data-table__head.css");
+@import url("../blocks/data-table/elements/data-table__body.css");
+@import url("../blocks/data-table/elements/data-table__row.css");
+@import url("../blocks/data-table/elements/data-table__header-cell.css");
+@import url("../blocks/data-table/elements/data-table__cell.css");
+@import url("../blocks/data-table/elements/data-table__code.css");
+@import url("../blocks/data-table/elements/data-table__actions.css");
+/* pagination */
+@import url("../blocks/pagination/pagination.css");
+@import url("../blocks/pagination/elements/pagination__info.css");
+@import url("../blocks/pagination/elements/pagination__controls.css");
+
+/* glossary */
+@import url("../blocks/glossary/glossary.css");
+@import url("../blocks/glossary/elements/glossary__item.css");
+@import url("../blocks/glossary/elements/glossary__term.css");
+@import url("../blocks/glossary/elements/glossary__def.css");
