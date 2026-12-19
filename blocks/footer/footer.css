@@ -1,0 +1,7 @@
+.footer {
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+  padding: var(--space-xl) 0;
+  margin-top: var(--space-xl);
+  font-size: var(--fs-small);
+}
