@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карточка продавца: Olist Мониторинг</title>
+  <meta name="description" content="Профиль отдельного продавца Olist: заказы по месяцам, выручка, сроки доставки, просрочки, средняя оценка и похожие магазины.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="header__skip" href="#main">Перейти к содержанию</a>
+    <div class="header__inner container">
+      <a class="header__logo" href="index.html">Olist Мониторинг</a>
+      <nav class="header__nav" aria-label="Основное меню">
+        <ul class="header__list">
+          <li><a class="header__link" href="index.html">Главная</a></li>
+          <li><a class="header__link" href="sales.html">Продажи</a></li>
+          <li><a class="header__link" href="logistics.html">Доставка</a></li>
+          <li><a class="header__link header__link--active" href="sellers.html">Продавцы</a></li>
+          <li><a class="header__link" href="reviews.html">Отзывы</a></li>
+          <li><a class="header__link" href="about.html">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="seller-hero-title">
+      <div class="hero__inner container">
+        <div>
+          <h1 class="hero__title" id="seller-hero-title">Профиль продавца <span data-seller="short-id">#6560211a</span></h1>
+          <p class="hero__lead">
+            Штат отправления: <strong data-seller="state">SP</strong>. Полный идентификатор в наборе Olist:
+            <code class="data-table__code" data-seller="full-id">6560211a19b47992c3666cc44a7e94c0</code>
+          </p>
+          <div class="hero__stat">
+            <span class="hero__stat-value" data-seller="orders">1 819 заказов</span>
+            <span class="hero__stat-label">выручка продавца <span data-seller="revenue">120 702,83 R$</span> за январь 2017 – август 2018 года</span>
+          </div>
+          <div class="hero__actions">
+            <button class="button" type="button" data-modal-open="modal-seller">Подробности расчёта</button>
+            <a class="button button--secondary" href="sellers.html">Назад в каталог</a>
+          </div>
+        </div>
+        <img
+          class="hero__image"
+          src="images/sellers-packing-640.webp"
+          srcset="images/sellers-packing-640.webp 640w, images/sellers-packing-1280.webp 1280w"
+          sizes="(min-width: 768px) 42vw, 100vw"
+          alt="Продавец упаковывает заказы в картонные коробки на столе рядом с ноутбуком"
+          width="1280"
+          height="854"
+        >
+      </div>
+    </section>
+
+    <section class="section" id="seller-monthly-section" aria-labelledby="seller-monthly-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="seller-monthly-title">Динамика заказов продавца по месяцам</h2>
+          <p class="section__lead">
+            Число доставленных заказов выбранного магазина по месяцам с января 2017 по август 2018 года.
+          </p>
+        </div>
+
+        <div class="chart-box">
+          <p class="chart-box__status" id="seller-chart-status" aria-live="polite">
+            Загрузка данных профиля продавца...
+          </p>
+          <div class="chart-box__scroll">
+            <div class="chart-box__canvas-wrap">
+              <canvas id="seller-monthly-chart" aria-label="Помесячное число доставленных заказов выбранного продавца"></canvas>
+            </div>
+          </div>
+          <p class="chart-box__dynamic" id="seller-dynamic-caption">
+            Продавец #6560211a выполнил 1 819 заказов за январь 2017 – август 2018 года на сумму 120 702,83 R$.
+          </p>
+          <p class="chart-box__note" id="seller-chart-conclusion">
+            Продавец 6560211a подключился к витрине в феврале 2017 года с пятью заказами и уже к весне вышел на уровень 40–60 заказов ежемесячно. В ноябре 2017 года спрос поднялся до 166 заказов, а абсолютный максимум пришёлся на июль 2018 года (196 заказов). Всего за девятнадцать активных месяцев выполнено 1 819 заказов.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="seller-quality-section" aria-labelledby="seller-quality-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="seller-quality-title">Оценки покупателей и дисциплина доставки</h2>
+          <p class="section__lead">
+            Сравнение показателей магазина со средними значениями всего маркетплейса за 20 месяцев (12,5 дня, 6,79 % просрочек, оценка 4,16).
+          </p>
+        </div>
+
+        <div class="grid grid--three">
+          <article class="card">
+            <h3 class="card__title">Средняя оценка</h3>
+            <p class="card__value" data-seller="score">3,98 из 5</p>
+            <p class="card__text">Средняя оценка по всей площадке составляет 4,16 балла.</p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Средний срок доставки</h3>
+            <p class="card__value" data-seller="days">9,6 дня</p>
+            <p class="card__text" data-seller="days-note">Быстрее среднего срока по стране (12,5 дня).</p>
+          </article>
+          <article class="card" id="seller-late-card">
+            <span class="card__badge" data-seller="late-badge">&#9660; Ниже среднего по стране (6,79 %)</span>
+            <h3 class="card__title">Доля просрочек</h3>
+            <p class="card__value" data-seller="late">5,28 %</p>
+            <p class="card__text">Заказы, доставленные позже ожидаемой даты минимум на один день.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="seller-explanation-section" aria-labelledby="seller-explanation-title">
+      <div class="container">
+        <div class="callout">
+          <h2 class="callout__title" id="seller-explanation-title">Как формируется карточка продавца</h2>
+          <div id="seller-template-explanation">
+            <p class="callout__text">
+              Профиль каждого магазина строится по единому шаблону: код продавца считывается из адреса страницы и сопоставляется с записью в общем каталоге витрины. Исходные идентификаторы продавцов в наборе Olist обезличены тридцатидвухсимвольным кодом без указания названия магазина. При расчёте выручки учитываются только товарные позиции данного продавца без стоимости доставки.
+            </p>
+            <p class="callout__text">
+              Если покупатель оформил корзину с товарами сразу нескольких магазинов, сам заказ учитывается в статистике каждого участника, чтобы не занижать фактическое число доставок. Средний срок доставки, доля просрочек и средняя оценка магазина сопоставляются с общими показателями маркетплейса за январь 2017 – август 2018 года: 12,5 дня в пути, 6,79 % опозданий и 4,16 балла.
+            </p>
+          </div>
+          <p class="callout__text callout__text--summary" id="seller-summary-sentences">
+            Выбранный продавец 6560211a занимает первое место в каталоге по числу доставленных заказов (1 819) и привозит посылки заметно быстрее среднего по стране (9,6 дня при 5,28 % просрочек). При этом средняя оценка магазина составляет 3,98 балла и немного уступает среднему уровню площадки 4,16, что говорит о претензиях к товарам, а не к срокам перевозки.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="similar-sellers-section" aria-labelledby="similar-sellers-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="similar-sellers-title">Похожие продавцы из штата <span data-seller="similar-state">SP</span></h2>
+          <p class="section__lead">
+            Ближайшие по объёму заказов магазины из того же штата для быстрого сопоставления сроков, просрочек и оценок.
+          </p>
+        </div>
+
+        <div class="grid grid--three section__intro" id="similar-sellers-grid">
+          <article class="card">
+            <h3 class="card__title">Продавец #4a3ca931</h3>
+            <p class="card__value">1 772 заказа</p>
+            <p class="card__text">Выручка 196 882,12 R$, просрочки 9,71 %, оценка 3,85.</p>
+            <a class="card__link" href="seller.html?id=4a3ca9315b744ce9f8e9374361493884">Открыть профиль</a>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Продавец #cc419e06</h3>
+            <p class="card__value">1 651 заказ</p>
+            <p class="card__text">Выручка 101 090,96 R$, просрочки 5,27 %, оценка 4,15.</p>
+            <a class="card__link" href="seller.html?id=cc419e0650a3c5ba77189a1882b7556a">Открыть профиль</a>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Продавец #1f50f920</h3>
+            <p class="card__value">1 399 заказов</p>
+            <p class="card__text">Выручка 106 655,71 R$, просрочки 8,86 %, оценка 4,14.</p>
+            <a class="card__link" href="seller.html?id=1f50f920176fa81dab994f9023523100">Открыть профиль</a>
+          </article>
+        </div>
+
+        <a class="button" href="sellers.html">Вернуться в каталог продавцов</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal-seller" role="dialog" aria-modal="true" aria-labelledby="modal-seller-title" hidden>
+    <div class="modal__dialog">
+      <h2 class="modal__title" id="modal-seller-title">Подробности по продавцу <span data-modal-seller="short-id">#6560211a</span></h2>
+      <button class="modal__close" type="button" aria-label="Закрыть окно">&times;</button>
+      <p><strong>Полный код и штат:</strong> <code class="data-table__code" data-modal-seller="full-id">6560211a19b47992c3666cc44a7e94c0</code> (<span data-modal-seller="state">SP</span>).</p>
+      <p><strong>Объём продаж:</strong> <span data-modal-seller="orders">1 819</span> доставленных заказов на сумму <span data-modal-seller="revenue">120 702,83 R$</span> по цене товаров без доставки.</p>
+      <p><strong>Доставка и оценки:</strong> средний срок <span data-modal-seller="days">9,6 дня</span>, доля просрочек <span data-modal-seller="late">5,28 %</span>, средняя оценка <span data-modal-seller="score">3,98</span> из 5.</p>
+      <p><strong>Правило подсчёта:</strong> заказ с товарами разных магазинов учитывается у каждого участника, а в его выручку входит только стоимость его собственных позиций.</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        Данные: <a class="footer__link" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Brazilian E-Commerce Public Dataset by Olist (Kaggle)</a>,
+        лицензия <a class="footer__link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
+      </p>
+      <p class="footer__text">
+        <a class="footer__link" href="about.html">О данных и источниках</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/vendor/chart.umd.min.js" defer></script>
+  <script src="js/utils.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/seller.js" defer></script>
+</body>
+</html>

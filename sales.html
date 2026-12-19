@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Продажи и категории: Olist Мониторинг</title>
+  <meta name="description" content="Помесячная динамика выручки и заказов, сезонность и рейтинг 74 товарных категорий маркетплейса Olist за 2017–2018 годы.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="header__skip" href="#main">Перейти к содержанию</a>
+    <div class="header__inner container">
+      <a class="header__logo" href="index.html">Olist Мониторинг</a>
+      <nav class="header__nav" aria-label="Основное меню">
+        <ul class="header__list">
+          <li><a class="header__link" href="index.html">Главная</a></li>
+          <li><a class="header__link header__link--active" href="sales.html" aria-current="page">Продажи</a></li>
+          <li><a class="header__link" href="logistics.html">Доставка</a></li>
+          <li><a class="header__link" href="sellers.html">Продавцы</a></li>
+          <li><a class="header__link" href="reviews.html">Отзывы</a></li>
+          <li><a class="header__link" href="about.html">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="sales-hero-title">
+      <div class="hero__inner container">
+        <div>
+          <h1 class="hero__title" id="sales-hero-title">Динамика продаж и сезонность спроса</h1>
+          <div id="seasonality-story">
+            <p class="hero__lead">
+              Набор данных Olist охватывает двадцать полных месяцев с января 2017 по август 2018 года и показывает устойчивый рост площадки.
+            </p>
+            <p class="hero__text">
+              В январе 2017 года доставлено 750 заказов на сумму 111,8 тыс. R$, а к лету ежемесячный оборот превысил 400 тыс. R$. Главный сезонный всплеск пришёлся на ноябрь 2017 года во время распродаж «чёрной пятницы»: число заказов поднялось до 7 288, а выручка достигла максимума в 987,6 тыс. R$.
+            </p>
+            <p class="hero__text">
+              За двенадцать месяцев 2017 года покупатели оформили 43 426 заказов на 5 962,6 тыс. R$. В первые восемь месяцев 2018 года объём закрепился на высоком уровне: 52 777 заказов принесли 7 217,2 тыс. R$.
+            </p>
+          </div>
+          <div class="hero__actions">
+            <a class="button" href="#monthly-section">К графику по месяцам</a>
+            <button class="button button--secondary" type="button" data-modal-open="modal-forecast">Калькулятор прогноза</button>
+            <button class="button button--secondary" type="button" data-modal-open="modal-metrics">Расшифровка показателей</button>
+          </div>
+        </div>
+        <img
+          class="hero__image"
+          src="images/sales-season-640.webp"
+          srcset="images/sales-season-640.webp 640w, images/sales-season-1280.webp 1280w"
+          sizes="(min-width: 768px) 42vw, 100vw"
+          alt="Праздничные подарочные коробки с лентами к сезону распродаж"
+          width="1280"
+          height="954"
+        >
+      </div>
+    </section>
+
+    <section class="section" id="monthly-section" aria-labelledby="monthly-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="monthly-title">Помесячная выручка и число заказов</h2>
+          <p class="section__lead">
+            Помесячная динамика выручки и числа доставленных заказов за полные месяцы с января 2017 по август 2018 года (не менее 500 заказов в месяце). На узких экранах область графика прокручивается по горизонтали.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar__field">
+            <label class="toolbar__label" for="period-filter">Период</label>
+            <select class="toolbar__control" id="period-filter" name="period">
+              <option value="all">Все 20 месяцев (01.2017 – 08.2018)</option>
+              <option value="2017">2017 год (12 месяцев)</option>
+              <option value="2018">2018 год (январь – август)</option>
+            </select>
+          </div>
+          <div class="toolbar__field">
+            <label class="toolbar__label" for="metric-filter">Показатель</label>
+            <select class="toolbar__control" id="metric-filter" name="metric">
+              <option value="revenue">Выручка, R$</option>
+              <option value="orders">Число заказов, шт.</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chart-box">
+          <p class="chart-box__status" id="monthly-status" aria-live="polite">
+            Загрузка помесячной статистики...
+          </p>
+          <div class="chart-box__scroll">
+            <div class="chart-box__canvas-wrap">
+              <canvas id="monthly-chart" aria-label="Помесячная динамика продаж в бразильских реалах и заказах"></canvas>
+            </div>
+          </div>
+          <p class="chart-box__dynamic" id="monthly-dynamic-caption">
+            Выручка за январь 2017 – август 2018 года составила 13 179 777,95 R$ (96 203 заказа, средний чек 137,00 R$).
+          </p>
+          <p class="chart-box__note" id="monthly-conclusion">
+            С января по ноябрь 2017 года месячная выручка увеличилась почти в девять раз, с 111,8 тыс. R$ до 987,6 тыс. R$. После декабрьского спада до 726,0 тыс. R$ в начале 2018 года площадка вышла на плато 826–978 тыс. R$ в месяц. За первые восемь месяцев 2018 года оборот превысил итог всего 2017 года на 21,0 %.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="categories-section" aria-labelledby="categories-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="categories-title">Рейтинг товарных категорий</h2>
+          <p class="section__lead">
+            Крупнейшие категории из 74 товарных групп набора Olist с русскими переводами для ведущих направлений и долей в общей выручке.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar__field">
+            <label class="toolbar__label" for="category-limit">Размер рейтинга</label>
+            <select class="toolbar__control" id="category-limit" name="limit">
+              <option value="10">Топ-10 категорий</option>
+              <option value="15">Топ-15 категорий</option>
+            </select>
+          </div>
+          <div class="toolbar__field">
+            <label class="toolbar__label" for="category-metric">Сортировка</label>
+            <select class="toolbar__control" id="category-metric" name="category-metric">
+              <option value="revenue">По выручке, R$</option>
+              <option value="orders">По числу заказов, шт.</option>
+            </select>
+          </div>
+          <p class="toolbar__meta">Окно расчёта: все 20 месяцев (74 категории)</p>
+        </div>
+
+        <div class="chart-box">
+          <p class="chart-box__status" id="categories-status" aria-live="polite">
+            Загрузка рейтинга категорий...
+          </p>
+          <div class="chart-box__scroll">
+            <div class="chart-box__canvas-wrap">
+              <canvas id="categories-chart" aria-label="Рейтинг крупнейших товарных категорий по выручке и заказам"></canvas>
+            </div>
+          </div>
+          <p class="chart-box__dynamic" id="categories-dynamic-caption">
+            Первые пять категорий за январь 2017 – август 2018 года принесли 5 256 307,18 R$ (39,88 % общей выручки).
+          </p>
+          <p class="chart-box__note" id="categories-conclusion">
+            Пять ведущих категорий из 74 дают 39,88 % всей выручки площадки. Первое место занимает «Красота и здоровье» с результатом 1 229,6 тыс. R$ (9,33 %), второе место у категории «Часы и подарки» (8,83 %), несмотря на меньшее число заказов из-за более высокого чека. Больше всего заказов собрал «Текстиль для дома» (9 267 заказов, 7,76 % выручки).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="revenue-callout-title">
+      <div class="container">
+        <div class="callout">
+          <h2 class="callout__title" id="revenue-callout-title">Как считалась выручка</h2>
+          <p class="callout__text" id="revenue-callout-text">
+            Выручка считается как сумма цен всех товарных позиций в доставленных заказах без учёта стоимости перевозки. Чтобы несколько товаров в одной корзине не удваивали общие показатели, позиции заранее свёрнуты до уровня отдельного заказа: это дало 96 203 строки вместо 109 872 при прямом объединении. Неполные месяцы, где меньше 500 заказов, исключены из графика и итоговых сумм.
+          </p>
+          <button class="button button--secondary" type="button" data-modal-open="modal-metrics">Формулы всех показателей</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="sales-cta-title">
+      <div class="container">
+        <div class="cta__box cta__box--single">
+          <div>
+            <h2 class="cta__title" id="sales-cta-title">Проверить, как нагрузка повлияла на доставку</h2>
+            <p class="cta__text">
+              Всплеск заказов в конце 2017 и начале 2018 года увеличил нагрузку на перевозчиков. Следующий раздел показывает, в каких штатах Бразилии посылки чаще приходят с опозданием и сколько дней занимает доставка.
+            </p>
+            <a class="button" href="logistics.html">Перейти к разделу «Доставка»</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal-metrics" role="dialog" aria-modal="true" aria-labelledby="modal-metrics-title" hidden>
+    <div class="modal__dialog">
+      <h2 class="modal__title" id="modal-metrics-title">Расшифровка показателей</h2>
+      <button class="modal__close" type="button" aria-label="Закрыть окно">&times;</button>
+      <p><strong>Окно и база расчёта:</strong> учтены 96 203 доставленных заказа за январь 2017 – август 2018 года с заполненными датами покупки, фактической и ожидаемой доставки.</p>
+      <p><strong>Выручка:</strong> сумма цен товарных позиций без учёта платы за доставку.</p>
+      <p><strong>Средний чек:</strong> выручка, делённая на число учтённых заказов (<code>13 179 777,95 / 96 203 = 137,00 R$</code>).</p>
+      <p><strong>Доля просрочек:</strong> процент заказов, доставленных позже ожидаемой даты минимум на один календарный день (<code>6 531 / 96 203 = 6,79 %</code>).</p>
+      <p><strong>Средняя оценка:</strong> среднее арифметическое последнего отзыва по каждому из 95 560 оценённых заказов.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-forecast" role="dialog" aria-modal="true" aria-labelledby="modal-forecast-title" hidden>
+    <div class="modal__dialog">
+      <h2 class="modal__title" id="modal-forecast-title">Калькулятор прогноза выручки</h2>
+      <button class="modal__close" type="button" aria-label="Закрыть окно">&times;</button>
+      <div class="toolbar">
+        <div class="toolbar__field">
+          <label class="toolbar__label" for="forecast-period">Базовый период</label>
+          <select class="toolbar__control" id="forecast-period" name="forecast-period">
+            <option value="all">Все 20 мес. (2017–2018)</option>
+            <option value="2017">2017 год (12 мес.)</option>
+            <option value="2018">2018 год (янв–авг)</option>
+          </select>
+        </div>
+        <div class="toolbar__field">
+          <label class="toolbar__label" for="forecast-growth">Ожидаемый рост выручки, %</label>
+          <input class="toolbar__control" id="forecast-growth" name="forecast-growth" type="number" value="10" min="-90" max="500" step="1">
+        </div>
+      </div>
+      <div id="forecast-output" aria-live="polite">
+        <p class="chart-box__status" id="forecast-status" hidden></p>
+        <p class="chart-box__dynamic">
+          Ожидаемая выручка: <strong data-forecast="projected">нет данных</strong>
+        </p>
+        <p><strong>Текущая выручка периода:</strong> <span data-forecast="current">нет данных</span></p>
+        <p><strong>Изменение выручки:</strong> <span data-forecast="delta">нет данных</span></p>
+        <p><strong>Средний чек периода:</strong> <span data-forecast="avg-check">нет данных</span></p>
+      </div>
+      <p class="card__text">
+        Формулы расчёта: прогноз выручки = текущая выручка × (1 + рост / 100); средний чек = выручка / число заказов. Ввод допускается в диапазоне от −90 % до +500 %.
+      </p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        Данные: <a class="footer__link" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Brazilian E-Commerce Public Dataset by Olist (Kaggle)</a>,
+        лицензия <a class="footer__link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
+      </p>
+      <p class="footer__text">
+        <a class="footer__link" href="about.html">О данных и источниках</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/vendor/chart.umd.min.js" defer></script>
+  <script src="js/utils.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/sales.js" defer></script>
+</body>
+</html>
