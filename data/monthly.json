@@ -1,0 +1,180 @@
+{
+ "meta": {
+  "currency": "R$",
+  "window": [
+   "2017-01",
+   "2018-08"
+  ],
+  "freight_included": false,
+  "source": "Olist, CC BY-NC-SA 4.0"
+ },
+ "summary": {
+  "orders": 96203,
+  "revenue": 13179777.95,
+  "avg_check": 137.0,
+  "late_share": 6.79,
+  "avg_score": 4.16
+ },
+ "months": [
+  {
+   "month": "2017-01",
+   "orders": 750,
+   "revenue": 111798.36,
+   "late_share": 2.93,
+   "avg_score": 4.2,
+   "avg_check": 149.06
+  },
+  {
+   "month": "2017-02",
+   "orders": 1653,
+   "revenue": 234223.4,
+   "late_share": 2.96,
+   "avg_score": 4.2,
+   "avg_check": 141.7
+  },
+  {
+   "month": "2017-03",
+   "orders": 2546,
+   "revenue": 359198.85,
+   "late_share": 4.56,
+   "avg_score": 4.19,
+   "avg_check": 141.08
+  },
+  {
+   "month": "2017-04",
+   "orders": 2303,
+   "revenue": 340669.68,
+   "late_share": 6.56,
+   "avg_score": 4.14,
+   "avg_check": 147.92
+  },
+  {
+   "month": "2017-05",
+   "orders": 3545,
+   "revenue": 489159.25,
+   "late_share": 2.99,
+   "avg_score": 4.24,
+   "avg_check": 137.99
+  },
+  {
+   "month": "2017-06",
+   "orders": 3135,
+   "revenue": 421923.37,
+   "late_share": 3.03,
+   "avg_score": 4.22,
+   "avg_check": 134.58
+  },
+  {
+   "month": "2017-07",
+   "orders": 3872,
+   "revenue": 481604.52,
+   "late_share": 2.79,
+   "avg_score": 4.26,
+   "avg_check": 124.38
+  },
+  {
+   "month": "2017-08",
+   "orders": 4193,
+   "revenue": 554699.7,
+   "late_share": 2.91,
+   "avg_score": 4.31,
+   "avg_check": 132.29
+  },
+  {
+   "month": "2017-09",
+   "orders": 4150,
+   "revenue": 607399.67,
+   "late_share": 4.39,
+   "avg_score": 4.27,
+   "avg_check": 146.36
+  },
+  {
+   "month": "2017-10",
+   "orders": 4478,
+   "revenue": 648247.65,
+   "late_share": 4.18,
+   "avg_score": 4.21,
+   "avg_check": 144.76
+  },
+  {
+   "month": "2017-11",
+   "orders": 7288,
+   "revenue": 987648.07,
+   "late_share": 12.4,
+   "avg_score": 3.99,
+   "avg_check": 135.52
+  },
+  {
+   "month": "2017-12",
+   "orders": 5513,
+   "revenue": 726033.19,
+   "late_share": 7.46,
+   "avg_score": 4.09,
+   "avg_check": 131.69
+  },
+  {
+   "month": "2018-01",
+   "orders": 7069,
+   "revenue": 924645.0,
+   "late_share": 5.7,
+   "avg_score": 4.11,
+   "avg_check": 130.8
+  },
+  {
+   "month": "2018-02",
+   "orders": 6555,
+   "revenue": 826437.13,
+   "late_share": 14.13,
+   "avg_score": 3.88,
+   "avg_check": 126.08
+  },
+  {
+   "month": "2018-03",
+   "orders": 7003,
+   "revenue": 953356.25,
+   "late_share": 18.96,
+   "avg_score": 3.81,
+   "avg_check": 136.14
+  },
+  {
+   "month": "2018-04",
+   "orders": 6798,
+   "revenue": 973534.09,
+   "late_share": 4.5,
+   "avg_score": 4.21,
+   "avg_check": 143.21
+  },
+  {
+   "month": "2018-05",
+   "orders": 6749,
+   "revenue": 977544.69,
+   "late_share": 6.56,
+   "avg_score": 4.24,
+   "avg_check": 144.84
+  },
+  {
+   "month": "2018-06",
+   "orders": 6096,
+   "revenue": 855591.97,
+   "late_share": 1.16,
+   "avg_score": 4.31,
+   "avg_check": 140.35
+  },
+  {
+   "month": "2018-07",
+   "orders": 6156,
+   "revenue": 867486.47,
+   "late_share": 3.38,
+   "avg_score": 4.32,
+   "avg_check": 140.92
+  },
+  {
+   "month": "2018-08",
+   "orders": 6351,
+   "revenue": 838576.64,
+   "late_share": 6.19,
+   "avg_score": 4.31,
+   "avg_check": 132.04
+  }
+ ]
+}

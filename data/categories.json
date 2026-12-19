@@ -1,0 +1,606 @@
+{
+ "meta": {
+  "currency": "R$",
+  "window": [
+   "2017-01",
+   "2018-08"
+  ],
+  "freight_included": false,
+  "note": "заказ учитывается в каждой категории, где есть его позиции",
+  "source": "Olist, CC BY-NC-SA 4.0"
+ },
+ "categories": [
+  {
+   "category_pt": "beleza_saude",
+   "category_en": "health_beauty",
+   "category_ru": "Красота и здоровье",
+   "orders": 8610,
+   "revenue": 1229557.5,
+   "share": 9.33
+  },
+  {
+   "category_pt": "relogios_presentes",
+   "category_en": "watches_gifts",
+   "category_ru": "Часы и подарки",
+   "orders": 5489,
+   "revenue": 1163187.91,
+   "share": 8.83
+  },
+  {
+   "category_pt": "cama_mesa_banho",
+   "category_en": "bed_bath_table",
+   "category_ru": "Текстиль для дома",
+   "orders": 9267,
+   "revenue": 1022955.77,
+   "share": 7.76
+  },
+  {
+   "category_pt": "esporte_lazer",
+   "category_en": "sports_leisure",
+   "category_ru": "Спорт и досуг",
+   "orders": 7512,
+   "revenue": 952661.4,
+   "share": 7.23
+  },
+  {
+   "category_pt": "informatica_acessorios",
+   "category_en": "computers_accessories",
+   "category_ru": "Компьютерные аксессуары",
+   "orders": 6517,
+   "revenue": 887944.6,
+   "share": 6.74
+  },
+  {
+   "category_pt": "moveis_decoracao",
+   "category_en": "furniture_decor",
+   "category_ru": "Мебель и декор",
+   "orders": 6258,
+   "revenue": 706237.17,
+   "share": 5.36
+  },
+  {
+   "category_pt": "utilidades_domesticas",
+   "category_en": "housewares",
+   "category_ru": "Товары для дома",
+   "orders": 5734,
+   "revenue": 614341.62,
+   "share": 4.66
+  },
+  {
+   "category_pt": "cool_stuff",
+   "category_en": "cool_stuff",
+   "category_ru": "Оригинальные товары",
+   "orders": 3552,
+   "revenue": 609158.0,
+   "share": 4.62
+  },
+  {
+   "category_pt": "automotivo",
+   "category_en": "auto",
+   "category_ru": "Автотовары",
+   "orders": 3801,
+   "revenue": 577721.09,
+   "share": 4.38
+  },
+  {
+   "category_pt": "ferramentas_jardim",
+   "category_en": "garden_tools",
+   "category_ru": "Садовые инструменты",
+   "orders": 3443,
+   "revenue": 469135.4,
+   "share": 3.56
+  },
+  {
+   "category_pt": "brinquedos",
+   "category_en": "toys",
+   "category_ru": "Игрушки",
+   "orders": 3781,
+   "revenue": 466990.99,
+   "share": 3.54
+  },
+  {
+   "category_pt": "bebes",
+   "category_en": "baby",
+   "category_ru": "Товары для малышей",
+   "orders": 2800,
+   "revenue": 399050.67,
+   "share": 3.03
+  },
+  {
+   "category_pt": "perfumaria",
+   "category_en": "perfumery",
+   "category_ru": "Парфюмерия",
+   "orders": 3060,
+   "revenue": 385315.55,
+   "share": 2.92
+  },
+  {
+   "category_pt": "telefonia",
+   "category_en": "telephony",
+   "category_ru": "Телефония",
+   "orders": 4086,
+   "revenue": 309631.94,
+   "share": 2.35
+  },
+  {
+   "category_pt": "moveis_escritorio",
+   "category_en": "office_furniture",
+   "category_ru": "Офисная мебель",
+   "orders": 1248,
+   "revenue": 266853.43,
+   "share": 2.02
+  },
+  {
+   "category_pt": "papelaria",
+   "category_en": "stationery",
+   "category_ru": null,
+   "orders": 2264,
+   "revenue": 223788.69,
+   "share": 1.7
+  },
+  {
+   "category_pt": "pcs",
+   "category_en": "computers",
+   "category_ru": null,
+   "orders": 177,
+   "revenue": 218684.14,
+   "share": 1.66
+  },
+  {
+   "category_pt": "pet_shop",
+   "category_en": "pet_shop",
+   "category_ru": null,
+   "orders": 1684,
+   "revenue": 211005.96,
+   "share": 1.6
+  },
+  {
+   "category_pt": "instrumentos_musicais",
+   "category_en": "musical_instruments",
+   "category_ru": null,
+   "orders": 611,
+   "revenue": 184315.74,
+   "share": 1.4
+  },
+  {
+   "category_pt": "eletroportateis",
+   "category_en": "small_appliances",
+   "category_ru": null,
+   "orders": 609,
+   "revenue": 182754.12,
+   "share": 1.39
+  },
+  {
+   "category_pt": "sem_categoria",
+   "category_en": "sem_categoria",
+   "category_ru": "Без категории",
+   "orders": 1390,
+   "revenue": 170660.74,
+   "share": 1.29
+  },
+  {
+   "category_pt": "eletronicos",
+   "category_en": "electronics",
+   "category_ru": null,
+   "orders": 2516,
+   "revenue": 154935.94,
+   "share": 1.18
+  },
+  {
+   "category_pt": "fashion_bolsas_e_acessorios",
+   "category_en": "fashion_bags_accessories",
+   "category_ru": null,
+   "orders": 1812,
+   "revenue": 148945.19,
+   "share": 1.13
+  },
+  {
+   "category_pt": "consoles_games",
+   "category_en": "consoles_games",
+   "category_ru": null,
+   "orders": 1011,
+   "revenue": 144384.01,
+   "share": 1.1
+  },
+  {
+   "category_pt": "construcao_ferramentas_construcao",
+   "category_en": "construction_tools_construction",
+   "category_ru": null,
+   "orders": 736,
+   "revenue": 142108.49,
+   "share": 1.08
+  },
+  {
+   "category_pt": "malas_acessorios",
+   "category_en": "luggage_accessories",
+   "category_ru": null,
+   "orders": 1019,
+   "revenue": 138701.63,
+   "share": 1.05
+  },
+  {
+   "category_pt": "eletrodomesticos_2",
+   "category_en": "home_appliances_2",
+   "category_ru": null,
+   "orders": 227,
+   "revenue": 107953.95,
+   "share": 0.82
+  },
+  {
+   "category_pt": "casa_construcao",
+   "category_en": "home_construction",
+   "category_ru": null,
+   "orders": 483,
+   "revenue": 81407.57,
+   "share": 0.62
+  },
+  {
+   "category_pt": "eletrodomesticos",
+   "category_en": "home_appliances",
+   "category_ru": null,
+   "orders": 747,
+   "revenue": 78832.48,
+   "share": 0.6
+  },
+  {
+   "category_pt": "agro_industria_e_comercio",
+   "category_en": "agro_industry_and_commerce",
+   "category_ru": null,
+   "orders": 177,
+   "revenue": 70566.1,
+   "share": 0.54
+  },
+  {
+   "category_pt": "moveis_sala",
+   "category_en": "furniture_living_room",
+   "category_ru": null,
+   "orders": 414,
+   "revenue": 67350.7,
+   "share": 0.51
+  },
+  {
+   "category_pt": "casa_conforto",
+   "category_en": "home_confort",
+   "category_ru": null,
+   "orders": 392,
+   "revenue": 58008.45,
+   "share": 0.44
+  },
+  {
+   "category_pt": "telefonia_fixa",
+   "category_en": "fixed_telephony",
+   "category_ru": null,
+   "orders": 207,
+   "revenue": 54610.33,
+   "share": 0.41
+  },
+  {
+   "category_pt": "climatizacao",
+   "category_en": "air_conditioning",
+   "category_ru": null,
+   "orders": 242,
+   "revenue": 51974.27,
+   "share": 0.39
+  },
+  {
+   "category_pt": "audio",
+   "category_en": "audio",
+   "category_ru": null,
+   "orders": 346,
+   "revenue": 50413.61,
+   "share": 0.38
+  },
+  {
+   "category_pt": "portateis_casa_forno_e_cafe",
+   "category_en": "small_appliances_home_oven_and_coffee",
+   "category_ru": null,
+   "orders": 72,
+   "revenue": 46589.56,
+   "share": 0.35
+  },
+  {
+   "category_pt": "moveis_cozinha_area_de_servico_jantar_e_jardim",
+   "category_en": "kitchen_dining_laundry_garden_furniture",
+   "category_ru": null,
+   "orders": 241,
+   "revenue": 45531.98,
+   "share": 0.35
+  },
+  {
+   "category_pt": "livros_interesse_geral",
+   "category_en": "books_general_interest",
+   "category_ru": null,
+   "orders": 495,
+   "revenue": 45256.25,
+   "share": 0.34
+  },
+  {
+   "category_pt": "construcao_ferramentas_iluminacao",
+   "category_en": "construction_tools_lights",
+   "category_ru": null,
+   "orders": 242,
+   "revenue": 39957.0,
+   "share": 0.3
+  },
+  {
+   "category_pt": "construcao_ferramentas_seguranca",
+   "category_en": "construction_tools_safety",
+   "category_ru": null,
+   "orders": 159,
+   "revenue": 38773.22,
+   "share": 0.29
+  },
+  {
+   "category_pt": "industria_comercio_e_negocios",
+   "category_en": "industry_commerce_and_business",
+   "category_ru": null,
+   "orders": 228,
+   "revenue": 37810.21,
+   "share": 0.29
+  },
+  {
+   "category_pt": "alimentos",
+   "category_en": "food",
+   "category_ru": null,
+   "orders": 440,
+   "revenue": 28651.25,
+   "share": 0.22
+  },
+  {
+   "category_pt": "market_place",
+   "category_en": "market_place",
+   "category_ru": null,
+   "orders": 269,
+   "revenue": 26880.48,
+   "share": 0.2
+  },
+  {
+   "category_pt": "construcao_ferramentas_jardim",
+   "category_en": "costruction_tools_garden",
+   "category_ru": null,
+   "orders": 190,
+   "revenue": 25096.28,
+   "share": 0.19
+  },
+  {
+   "category_pt": "artes",
+   "category_en": "art",
+   "category_ru": null,
+   "orders": 195,
+   "revenue": 23657.3,
+   "share": 0.18
+  },
+  {
+   "category_pt": "fashion_calcados",
+   "category_en": "fashion_shoes",
+   "category_ru": null,
+   "orders": 234,
+   "revenue": 22971.47,
+   "share": 0.17
+  },
+  {
+   "category_pt": "bebidas",
+   "category_en": "drinks",
+   "category_ru": null,
+   "orders": 287,
+   "revenue": 21529.84,
+   "share": 0.16
+  },
+  {
+   "category_pt": "sinalizacao_e_seguranca",
+   "category_en": "signaling_and_security",
+   "category_ru": null,
+   "orders": 138,
+   "revenue": 21315.05,
+   "share": 0.16
+  },
+  {
+   "category_pt": "moveis_quarto",
+   "category_en": "furniture_bedroom",
+   "category_ru": null,
+   "orders": 90,
+   "revenue": 19051.8,
+   "share": 0.14
+  },
+  {
+   "category_pt": "livros_tecnicos",
+   "category_en": "books_technical",
+   "category_ru": null,
+   "orders": 256,
+   "revenue": 18702.23,
+   "share": 0.14
+  },
+  {
+   "category_pt": "construcao_ferramentas_ferramentas",
+   "category_en": "costruction_tools_tools",
+   "category_ru": null,
+   "orders": 97,
+   "revenue": 15903.95,
+   "share": 0.12
+  },
+  {
+   "category_pt": "alimentos_bebidas",
+   "category_en": "food_drink",
+   "category_ru": null,
+   "orders": 221,
+   "revenue": 14942.88,
+   "share": 0.11
+  },
+  {
+   "category_pt": "fashion_roupa_masculina",
+   "category_en": "fashion_male_clothing",
+   "category_ru": null,
+   "orders": 105,
+   "revenue": 10427.43,
+   "share": 0.08
+  },
+  {
+   "category_pt": "fashion_underwear_e_moda_praia",
+   "category_en": "fashion_underwear_beach",
+   "category_ru": null,
+   "orders": 117,
+   "revenue": 9305.95,
+   "share": 0.07
+  },
+  {
+   "category_pt": "artigos_de_natal",
+   "category_en": "christmas_supplies",
+   "category_ru": null,
+   "orders": 125,
+   "revenue": 8737.84,
+   "share": 0.07
+  },
+  {
+   "category_pt": "tablets_impressao_imagem",
+   "category_en": "tablets_printing_image",
+   "category_ru": null,
+   "orders": 79,
+   "revenue": 7528.41,
+   "share": 0.06
+  },
+  {
+   "category_pt": "cine_foto",
+   "category_en": "cine_photo",
+   "category_ru": null,
+   "orders": 63,
+   "revenue": 6674.47,
+   "share": 0.05
+  },
+  {
+   "category_pt": "musica",
+   "category_en": "music",
+   "category_ru": null,
+   "orders": 38,
+   "revenue": 6034.35,
+   "share": 0.05
+  },
+  {
+   "category_pt": "dvds_blu_ray",
+   "category_en": "dvds_blu_ray",
+   "category_ru": null,
+   "orders": 56,
+   "revenue": 4542.59,
+   "share": 0.03
+  },
+  {
+   "category_pt": "artigos_de_festas",
+   "category_en": "party_supplies",
+   "category_ru": null,
+   "orders": 38,
+   "revenue": 4465.19,
+   "share": 0.03
+  },
+  {
+   "category_pt": "livros_importados",
+   "category_en": "books_imported",
+   "category_ru": null,
+   "orders": 50,
+   "revenue": 4418.86,
+   "share": 0.03
+  },
+  {
+   "category_pt": "moveis_colchao_e_estofado",
+   "category_en": "furniture_mattress_and_upholstery",
+   "category_ru": null,
+   "orders": 37,
+   "revenue": 4323.38,
+   "share": 0.03
+  },
+  {
+   "category_pt": "portateis_cozinha_e_preparadores_de_alimentos",
+   "category_en": "portateis_cozinha_e_preparadores_de_alimentos",
+   "category_ru": null,
+   "orders": 13,
+   "revenue": 3933.63,
+   "share": 0.03
+  },
+  {
+   "category_pt": "fashion_roupa_feminina",
+   "category_en": "fashio_female_clothing",
+   "category_ru": null,
+   "orders": 35,
+   "revenue": 2580.04,
+   "share": 0.02
+  },
+  {
+   "category_pt": "fashion_esporte",
+   "category_en": "fashion_sport",
+   "category_ru": null,
+   "orders": 26,
+   "revenue": 2094.52,
+   "share": 0.02
+  },
+  {
+   "category_pt": "la_cuisine",
+   "category_en": "la_cuisine",
+   "category_ru": null,
+   "orders": 13,
+   "revenue": 2054.99,
+   "share": 0.02
+  },
+  {
+   "category_pt": "artes_e_artesanato",
+   "category_en": "arts_and_craftmanship",
+   "category_ru": null,
+   "orders": 23,
+   "revenue": 1814.01,
+   "share": 0.01
+  },
+  {
+   "category_pt": "fraldas_higiene",
+   "category_en": "diapers_and_hygiene",
+   "category_ru": null,
+   "orders": 24,
+   "revenue": 1365.89,
+   "share": 0.01
+  },
+  {
+   "category_pt": "pc_gamer",
+   "category_en": "pc_gamer",
+   "category_ru": "Игровые компьютеры",
+   "orders": 7,
+   "revenue": 1306.95,
+   "share": 0.01
+  },
+  {
+   "category_pt": "flores",
+   "category_en": "flowers",
+   "category_ru": null,
+   "orders": 29,
+   "revenue": 1110.04,
+   "share": 0.01
+  },
+  {
+   "category_pt": "casa_conforto_2",
+   "category_en": "home_comfort_2",
+   "category_ru": null,
+   "orders": 24,
+   "revenue": 760.27,
+   "share": 0.01
+  },
+  {
+   "category_pt": "cds_dvds_musicais",
+   "category_en": "cds_dvds_musicals",
+   "category_ru": null,
+   "orders": 12,
+   "revenue": 730.0,
+   "share": 0.01
+  },
+  {
+   "category_pt": "fashion_roupa_infanto_juvenil",
+   "category_en": "fashion_childrens_clothes",
+   "category_ru": null,
+   "orders": 7,
+   "revenue": 519.95,
+   "share": 0.0
+  },
+  {
+   "category_pt": "seguros_e_servicos",
+   "category_en": "security_and_services",
+   "category_ru": null,
+   "orders": 2,
+   "revenue": 283.29,
+   "share": 0.0
+  }
+ ]
+}
