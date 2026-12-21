@@ -66,7 +66,7 @@ Brazilian E-Commerce Public Dataset by Olist: https://www.kaggle.com/datasets/ol
 - `data/` — пять агрегированных JSON-файлов (`monthly.json`, `categories.json`, `delivery-states.json`, `sellers.json`, `reviews.json`)
 - `images/` — оптимизированные фото в WebP (640/1280 и 400/800 px), две векторные SVG-схемы и `favicon.svg`
 - `notebooks/` — блокнот подготовки данных `olist_data_preparation.ipynb`
-- `docs/` — схема данных, формулы показателей, описание подготовки данных и скриншоты
+- `docs/` — схема данных, формулы показателей, описание подготовки данных, скриншоты (`docs/screenshots/`) и 21 каркасный макет страниц (`docs/wireframes/`)
 
 ## Подготовка данных
 
